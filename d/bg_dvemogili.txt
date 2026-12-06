@@ -1,0 +1,5 @@
+@bg_dvemogili|43.4|25.7|bg|Две могили
+Black Lom|h||||||128|209|o
+Guest House Edelvais|mh|||Елба 1|||1je|1es|o
+Комплекс "Фламинго";Жокей|h|||Shipka 5|7050||1ht|1d4|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1fd|100|mo

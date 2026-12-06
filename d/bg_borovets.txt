@@ -1,0 +1,38 @@
+@bg_borovets|42.1|23.4|bg|Боровец
+Hotel Olimp|h|3|147||||18p|1kv|o
+ELA hotel|h|3|74|Ela 1|2010||1ai|1km|o
+Хотел Ястребец Wellness & SPA|h|4|34||2010||183|1f5|o
+Borovets Hills Ski & Spa|h||||||18u|1eo|o
+Euphoria Club Hotel & Spa|h|||Shiroka Polyana 216|2010||1dk|1nn|o
+Forest House|mh||||||19k|1kr|o
+Hotel Iceberg|h||||||1b1|1ks|o
+Iglika Palace|h||||||1a3|1lo|o
+Radina's Way|h|4|||||1db|1iy|o
+Royal|h|3|||||1e2|1nm|o
+Sangria|h||||||19j|1lw|o
+Sokol Hotel|h||||||1bo|1l6|o
+Бор|h||||||1c0|1l9|o
+Виктория|mh|3|||||1bt|1kg|o
+Вила Елена|h||||||1ar|1mc|o
+Вила парк хотел|h||||||1bc|1kz|o
+Клепалски|mh||||||1bt|1ke|o
+Кокиче|mh||||||1bu|1kn|o
+Лион|h||||||1cd|1jk|o
+Лодж|h|4|||||1ac|1kf|o
+Попангелов|mh||||||19m|1l3|o
+Почивен дом "Енерго" НЕК|h||||||18p|1er|o
+Феста|h||||||19w|1mb|o
+Феста Чамкория|h|4|||||1dw|1i4|o
+Хотел Алпин|h|4|||||19p|1ls|o
+Хотел Ледени ангели|h|4|||||19m|1l9|o
+Хотел Мура|h|3|||2010||1ap|1l4|o
+Хотел Рила|h|4|||2010||19w|1lj|o
+хотел Мусала|h||||||195|1km|o
+хотел Орехите|h||||||1cn|1hu|o
+хотел Св. Георги|h||||||1ak|1m7|o
+хотел Св. Димитър|h||||||1bg|1ik|o
+Chalet (nom non renseigné)|ch||||||186|1f1|mo
+Hôtel (nom non renseigné)|h||||||sn|164|mo
+Rila Park Apartments & Spa|ap||||||18x|1eu|mo
+Semiramida Garden Apartments|ap||||||18r|1ee|mo
+Вилно селище Малина|ch||||||1cd|1p5|mo

@@ -1,0 +1,2 @@
+@bg_razliv|42.8|23.7|bg|Разлив
+Hyatt Regency Pravets Resort|h|4|242|Ezeroto 8|2161||ua|1hy|o

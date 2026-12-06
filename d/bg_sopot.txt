@@ -1,0 +1,9 @@
+@bg_sopot|42.5|24.6|bg|Сопот
+Nest.bg|mh||6||||18k|15h|o
+Скай вю|h||5|Stara Planina 49|||17d|17p|o
+Shterev|h||||||17v|w5|o
+Villa Georgia|mh||||||18v|15e|o
+Комплекс Щерев|h|||бул. Иван Вазов 2|||16n|17f|o
+Мезон Копса|h||||||156|tb|o
+Maison d'hôtes (nom non renseigné)|mh||1||||18c|16w|mo
+Motel (nom non renseigné)|mo||||||15m|1a6|mo

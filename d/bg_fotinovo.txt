@@ -1,0 +1,11 @@
+@bg_fotinovo|41.7|24.2|bg|Фотиново
+Чилингира|h||27||||1md|1v9|o
+Lisichevo|mo||||||vo|12r|o
+Атолука|mh||||||21l|111|o
+Бат Гена|mh||||||1jq|1wo|o
+Вила Липа|mh||||||29o|18q|o
+Вълчановата къща|mh|||Първа 30|4571||1ey|15q|o
+Равногор|h||||||1y2|1at|o
+Хотел Борика|h||||||1y3|1bl|o
+Maison d'hôtes (nom non renseigné)|mh||||||1s9|168|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1rt|160|mo

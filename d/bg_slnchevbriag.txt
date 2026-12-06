@@ -1,0 +1,254 @@
+@bg_slnchevbriag|42.5|27.4|bg|Слънчев бряг
+Barceló Royal Beach|h|5|304||||1ix|2f7|o
+Ivana Palace|h|4|224||||1lq|2gr|o
+Perla|h|3|125||||1jg|2f5|o
+Hotel Atol|h||36|Central street,Flower Street|8240||1i7|2dz|o
+Step|h||33|Step hotel, Kamelia distr.|8240||1gv|2cb|o
+Rose Garden Omax Hotel Apartments|h|3|23|Chaika 101|8240||1ja|2d8|o
+Zora|h|3|19||||1nc|2ja|o
+Миления|h|3|12||||1mk|2j5|o
+Amadeus|h||||||1kd|2ew|o
+Amadeus 15|mh||||||1j8|2du|o
+Amadeus V|h||||||1ig|2ci|o
+Amadeus XIX|h||||||1ly|2g5|o
+Aparthotel Rose Village|h|||Фрегата 6|8240||1bd|2d1|o
+Aphrodite Gardens|h||||||1f5|2bq|o
+Aqua Blue|h||||||1c9|2d1|o
+Aqua Nevis|h||||||1jm|2cs|o
+Aquaria|h||||||1au|2cq|o
+Arkite|h||||||1p5|2ex|o
+Astoria|h|4|||||1iu|2fn|o
+Avenue|h||||||1iq|2ek|o
+Avenue Deluxe|h||||||1gk|2cj|o
+Bahami Residence|h||||||1ji|2e8|o
+Balkan Breeze|h||||||1l6|2ep|o
+Blue Summer|h||||||1h0|2cc|o
+Boomerang|h|3|||||1h8|2cw|o
+Boulevard Sea Residence|h|3|||||1mi|2j1|o
+Bravo 1|h||||||1kb|2f8|o
+Bravo 2|h||||||1k6|2f3|o
+Bravo 3|h||||||1jx|2f0|o
+Briz|h|3|||||1jm|2gd|o
+Calypso|h||||||1br|2d1|o
+Casa Del Mar|h||||||1bc|2cy|o
+Complex Sunset|h||||||1zi|24u|o
+Corsica|h||||||1lw|2g8|o
+Cирена|h||||||1c0|2dh|o
+Deykin|h||||||1if|2dk|o
+Diamond Sky|h||||||1le|2fi|o
+Dreamwille|h||||||1ft|2c3|o
+Dune|h|5|||||1ir|2fx|o
+Efir 2|h||||||1m0|2go|o
+Elit 1|h|3|||||1m7|2hj|o
+Emilia Romana|h||||||1fq|2bu|o
+Flamingo|h|4|||||1lf|2gq|o
+Four Points Sunny Beach|h||||||1ig|2fg|o
+Friends|h|3|||||1lw|2gv|o
+Garden Nevis|h|3|||||1k2|2fm|o
+Gardenia Hills|h||||||1nq|2gj|o
+Gerber 4|h||||||1fs|2bv|o
+Gold Pearl|h|3|||||1lj|2hq|o
+Golden Fort|h||||||1gt|2d7|o
+Granat|h||||||1j3|2ee|o
+Grand Hotel Nirvana|h|4|||||1jc|2f4|o
+Grand Hotel Sunny Beach|h|4|||||1iz|2fo|o
+Grand Kamelia|h||||||1h5|2bw|o
+Happy Hotel & Spa|h||||||1lg|2ev|o
+Harmony Suites 1|h||||||1lf|2f6|o
+Harmony Suites 10 - Saint Vlas|h||||||1mn|2n7|o
+Harmony Suites 2|h||||||1lj|2fd|o
+Harmony Suites 3|h||||||1ll|2f6|o
+Harmony Suites Dream Island|h||||||1lt|2fs|o
+Helena Park|h|5|||||1ma|2j9|o
+Helena Resort|h||||||1m8|2j6|o
+Helena Sands|h|5|||||1m1|2j5|o
+Helvecija|h||||||1lh|2fz|o
+Hotel 415|ah||||||1km|2ep|o
+Hotel Alba|h||||||1ht|2em|o
+Hotel Club Bor|h||||||1hl|2eg|o
+Hotel HRIZANTEMA|h||||||1gj|2dh|o
+Hotel Jasmine|h||||||1ib|2ct|o
+Hotel Renaissanse|h||||||1bc|2cp|o
+Izida Palace|h||||||1kj|2eg|o
+Izola Paradise|h||||||1j5|2dz|o
+Jadore Secret Garden|h|4|||||1bm|2cq|o
+Jupiter|h||||||1iu|2ew|o
+Kalia Apartments|h||||||1jn|2ej|o
+Karlovo|h|3|||||1jn|2f5|o
+Kasandra|h||||||1l8|2f4|o
+Klisura|h||||||1jr|2fa|o
+Kokiche|h||||||1ig|2cx|o
+Lion Sunny Beach|h|4|||||1bj|2d5|o
+Lira|h||||||1lj|2g2|o
+Magnolia-3, apartments|ah||||||1g0|2bz|o
+Majestic|h|5|||||1lx|2ii|o
+Marack 2|h||||||1g3|2bg|o
+Mariner's Hotel|h||||||1lc|2fm|o
+Marvel Deluxe|h|||214|||1la|2fr|o
+Marvell|h|4|||||1lr|2hz|o
+Mercury Hotel|h||||||1im|2ev|o
+Nessebar View Holiday Complex|h||||||1pb|2g6|o
+Nimfa Rusalka|h|2|||||1br|2df|o
+Oleander House|h||||||1ja|2fl|o
+Opal|h||||||1je|2ep|o
+Orel|h|3|||||1ip|2fl|o
+Orpheus House 1|h||||||1as|2cj|o
+Pacific 2 Residence|h||||||1lj|2fm|o
+Pacific 3|h||||||1lq|2gd|o
+Palazzo|h||||||1bw|2cp|o
+Palazzo 2|h||||||1bq|2cn|o
+Paloma|h||||||1if|2du|o
+Party-Hotel Zornitza|h||||8240||1ic|2f1|o
+Pirop City|h||||||1lm|2fv|o
+Prestige City 1|h||||||1cs|2c4|o
+Rainbow|h|||кв. Фрегата 35|8230||1ci|2cx|o
+Rainbow 2|h|||кв. Фрегата 35|8240||1cj|2cn|o
+Rainbow 3 Resort Club|h|||35|8240||1cd|2cn|o
+Relax Holiday Complex & Spa|h|3||Първа|8240||1nb|2lw|o
+Relax c-x|h||||||1nb|2lw|o
+Rena|h||||||1bh|2cp|o
+Robinzon|h||||||1lk|2gd|o
+Rose village|h||||||1b7|2d4|o
+Royal Dreams|h|3|||||1b0|2d1|o
+Saphire|h||||||1j2|2ei|o
+Sea Diamond|h||||||1cx|2bw|o
+Sea Dreams|h||||||1fr|2c3|o
+Sea Grace|h||||||1bi|2ci|o
+Sea Regal|h||||||1cr|2d2|o
+Semiramida Garden|h||||||1k2|2ex|o
+Severina|h||||||1ly|2hg|o
+Solar|h|3|||||1hq|2dk|o
+Solmarine|h||||||1lu|2g1|o
+St. George Houses|h||||||1pj|2ge|o
+Sun City 1|h||||||1c7|2cp|o
+Sun Village|h||||||1jh|2e1|o
+Sun light|h||||||1ji|2dk|o
+Sunny Beauty Palace|h|3|||||1lc|2fc|o
+Sunny Day 2|h||||||1br|2ce|o
+Sunny Day 6, Kalizki Apartment|ah|||Ar 29 - 8|||1gf|21o|o
+Sunny Day Club|h|3|||||1lp|2hb|o
+Sunny Gardens|h|3|||||1lj|2gv|o
+Sunny Holiday Apartments|h||||||1b8|2cf|o
+Sunny Home|h||||||1gm|2cf|o
+Sunny Sea Palace|h||||||1lu|2h2|o
+Sunny Victory Apartments|h||||||1m0|2h9|o
+Sunny View North|h||||||1lm|2ff|o
+Sunrise Holiday Village|h||||||1m1|2go|o
+Sunset|h|4|||||1md|2iu|o
+Sweet Homes 2|h|||99|||1ji|2dc|o
+Sweet Homes 5|h|||85|||1jc|2dw|o
+Sweet Homes 7|h|||86|||1jf|2dz|o
+Tia Maria|h||||||1fv|2cp|o
+Todorka Sunny View Central|h||||||1c8|2c6|o
+VIP Style|h||||||1mg|2i7|o
+Victoria|h|4|||||1ji|2g6|o
+Victoria Residence|h|5|||||1ln|2hr|o
+Villa Bora|h||||||1j6|2f5|o
+Violet Garden|h||||||1jd|2d7|o
+Vista Del Mar|h||||||1mz|2lj|o
+Yalta|h||||||1my|2mk|o
+Yavor Palace|h|4|||||1hw|2e8|o
+Yunona|h||||||1j2|2f1|o
+Zornica Residence|h||||8240||1ik|2f0|o
+Zornitza aparthotel|h||||||1i9|2f5|o
+sun palace hotel|h||||||1ii|2em|o
+Авлига|h||||||1j4|2fq|o
+Актиня|h||||||1c0|2df|o
+Амарис|h||||||1g2|2cm|o
+Амфибия Бийч|h||||||1br|2di|o
+Антония|h||||||1mx|2ms|o
+Апарт-комплекс "Галеон"|h||||||1bc|2di|o
+Апарт-комплекс Шато Дел Мар|h||||||1lc|2ge|o
+Аркадия|h||||||1c1|2cq|o
+Астра|h||||||1hk|2dd|o
+Атос|h||||||1b7|2ct|o
+Аурелия|h||||||1c4|2cv|o
+Афродита 1|h||||||1fc|2c0|o
+Ваканционни Къщи Империал|h||||||1ot|2ge|o
+Вечна Р|h||||||1c2|2d4|o
+Вила Бригантина|h||||||1c5|2d4|o
+Грамада|h||||||1ih|2dv|o
+Гренада|h||||||1b4|2dg|o
+Гуэст Гоусе Летуга|mh||||||1tf|2d1|o
+Дева|h|3|||||1la|2fi|o
+Делфин|h||||||1bw|2dh|o
+Диамант|h||||||1im|2e8|o
+Елит 4|h||||||1cp|2cq|o
+Ескелсиор|h||||||1jr|2g7|o
+Заря|h||||||1hf|2dc|o
+Какао Резиденция|h||||||1cu|2d1|o
+Калина гарден|h||||||1hl|2e5|o
+Калофер|h||||||1jw|2fb|o
+Кондор|h||||||1i5|2dn|o
+Кубан|h||||||1i2|2eg|o
+Курортно студио|h||||||1n1|2hc|o
+Къщи за гости Вероника|mh||||||1tm|2b9|o
+Лагуна|h||||||1lc|2fz|o
+Ливи Парадайс|h||||||1ij|2cj|o
+Магнолия|h||||||1i2|2dj|o
+Мария Ревас|h||||||1bg|2d3|o
+Морска Звезда|h||||||1bv|2dl|o
+Нобел|h||||||1bi|2dg|o
+Пауталия|h||||||1b8|2d3|o
+Пеликан|h||||||1hx|2ds|o
+Посейдон|h||||||1m7|2i8|o
+Привилег|h|3|||||1mk|2iz|o
+Регата|h||||||1cg|2d1|o
+Роял Сън|h||||||1ff|2ck|o
+Съни Дей|h||||||1bm|2cy|o
+Съни Планекс|h||||||1b7|2cy|o
+Съни Хаус|h||||||1fk|2cc|o
+Таня|h||||||1ju|2g2|o
+Тийн палас|h||||||1bw|2c1|o
+Тракия|h||||||1g3|2di|o
+Тракия Плаза|h||||||1g6|2dd|o
+Туристическа спалня|ah||||||2lk|1cd|o
+Феста|h|4|||||1lw|2iz|o
+Флора|h||||||1jv|2fl|o
+Фрегата|h||||||1c3|2di|o
+Хелена Основен склад|h||||||1md|2j3|o
+Хотел Романс|h||||||1uo|2cb|o
+Хризантема|h|||Шеста|||1gh|2d9|o
+Чайка Бийч|h|4|||||1j9|2g1|o
+Чайка Бийч (Chaika Beach) / Metropol|h||||||1jg|2fx|o
+Чайка Бийч/Metropol|h||||||1jc|2ft|o
+Юнона|h||||||1iv|2ew|o
+квартира тынково|mh||||||1i5|1ya|o
+сомат|h||||||1xh|2bc|o
+тарантула|h||||||1gm|2c8|o
+фаворит|h||||||1cl|2d3|o
+Premium Apartment Midia Beach|ap||2|Flower Street|8240||1i0|2f8|mo
+Golden Dreams Vacation Apartment|ap||1||8240||1g9|2cn|mo
+Amadeus XI|ap||||||1en|2c6|mo
+Aphrodite Park|ap||||||1ey|2bk|mo
+Aphrodite Rose|ap||||||1et|2bs|mo
+Aphrodite-3|ap||||||1ez|2bz|mo
+Appartement touristique (nom non renseigné)|ap||||8240||1fl|2bx|mo
+Appartement touristique (nom non renseigné)|ap||||||1c2|2cs|mo
+Appartement touristique (nom non renseigné)|ap|||1-ва|||1bp|2e8|mo
+Bratanov Sunny Beach Plaza apartments|ap||||||1ls|2hr|mo
+Bratanov Sunset Beach 4 apartments|ap||||||1j8|2d3|mo
+Bratanov Trakia apartments|ap||||||1fz|2d5|mo
+Bratanov Yassen apartments|ap||||||1k4|2fv|mo
+Breeze Apartments|ap||||||1co|2d0|mo
+Chalet (nom non renseigné)|ch||||||1s7|29r|mo
+Cote D'Azure|ap||||||1eo|2bt|mo
+D1 Villas|ap||||||1zg|25h|mo
+Harmony Suites|ap||||||1gn|2bn|mo
+Hôtel (nom non renseigné)|h||||||1rc|2fy|mo
+Hôtel (nom non renseigné)|h||||||1n3|2l7|mo
+Hôtel (nom non renseigné)|h|||sunny beach 174|||1if|2ch|mo
+Hôtel (nom non renseigné)|h||||||1ml|2i6|mo
+Hôtel (nom non renseigné)|h||||||1fb|2cj|mo
+Hôtel (nom non renseigné)|h||||||1nd|2fq|mo
+Hôtel (nom non renseigné)|h||||||1iv|2fs|mo
+Hôtel (nom non renseigné)|h||||||1b7|2ct|mo
+Hôtel (nom non renseigné)|h|3||първа 8240|||1lm|2h1|mo
+Laguna|ap||||||1es|2c1|mo
+Silver Springs Apartments|ap||||||1eo|2c0|mo
+Sun City|ap||||||1c7|2ct|mo
+Sunny Day 4|ap||||||1d2|2b4|mo
+Venera Palace|ap||||||1ex|2c8|mo
+Виллаге Маллорца|ch||||||1rz|2cl|mo
+Съни Дрийм|ap||||||1j6|2d8|mo
+Чери гарден|ch||||||1ti|2bx|mo

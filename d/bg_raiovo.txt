@@ -1,0 +1,4 @@
+@bg_raiovo|42.2|23.3|bg|Райово
+Pullman Okol Golf Resort and Spa|h||||||24d|1sa|o
+Камелот|h||||||23k|1xa|o
+Къща за гости ОРЕХА|ap|||34-та 22|2017||1am|1ig|mo

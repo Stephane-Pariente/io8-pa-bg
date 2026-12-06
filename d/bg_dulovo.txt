@@ -1,0 +1,6 @@
+@bg_dulovo|43.6|26.7|bg|Дулово
+Dulovo Palace|h|||Плиска 2|7650||1l9|3gw|o
+Gallery|h||||||1q9|3eh|o
+Hotel Edelis|h||||||vu|zu|o
+Maxima|mh||||||1p3|3eh|o
+Hôtel (nom non renseigné)|h||||||15n|5gr|mo

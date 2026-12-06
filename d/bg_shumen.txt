@@ -1,0 +1,23 @@
+@bg_shumen|43.1|26.7|bg|Шумен
+Кьошкове|h||18|лесопарк "КЬОШКОВЕ"|9700||1a3|1hm|o
+Acktion|h|3|||||1cf|1qk|o
+Acktion Deluxe|h|||бул. Ришки проход 211|9700||15v|1z8|o
+Central|h|||бул. Славянски 88|9700||1bi|1q1|o
+Guesthouse Bulgarka|mh||||||10r|2dk|o
+Hotel Contessa|h||||||1b8|1tu|o
+Old Town|h||||||18w|1g4|o
+Rimini|h|3|||||1cb|1qa|o
+Saint George Guest House|mh||||||1e0|327|o
+Villa Tsaritsa|h||||||18d|1ho|o
+Валентина|mh||||||1cp|34d|o
+Златея|mh||||||1cw|33t|o
+Куманови къщи|mh||||||1d8|33l|o
+Мадара Омая|mh||||||1bf|31m|o
+Марина|mh||||||1ct|31n|o
+Ночеви|mh||||||1cl|341|o
+Панорама|mh||||||1d8|32f|o
+Рубо|h||||||1dk|1rg|o
+Хотел Орбита|h||||||1ad|1ia|o
+Хотел Шумен|h|||бул. Симеон Велики 82|||1bk|1ng|o
+Chalet (nom non renseigné)|ch||||||17s|1gk|mo
+Hôtel (nom non renseigné)|h||||||155|1qf|mo

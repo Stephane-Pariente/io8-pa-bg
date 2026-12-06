@@ -1,0 +1,4 @@
+@bg_smochevo|42.0|22.9|bg|Смочево
+Bon Bon Struma|h||||||16s|s4|o
+Villa Aya|mh||||||13v|1hb|o
+Комплекс "Кабей"|h||||||1e9|1d7|o

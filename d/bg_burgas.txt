@@ -1,0 +1,90 @@
+@bg_burgas|42.3|27.2|bg|Burgas
+AluaSoul Sunny Beach|h|4|397||8240||30c|3ya|o
+Хотел "Парк"|h|1|143|Park Lake|||1m7|25x|o
+Вили Марс|mh||9||||36p|43a|o
+Alua Sunny Beach Resort & Spa|h|5||Sunny Beach|8240||361|456|o
+Atlantis|h||||||210|2k3|o
+Augusta|h||||||36j|43a|o
+Belle Air|h||||||36h|44w|o
+Blue Bay|h||||||35r|43a|o
+Carina|h||||||35r|43f|o
+Central|h|||Ивайло 60|8000||1in|21e|o
+City Hotel|h|3|||||1sp|207|o
+Dolphin|h||||||35t|43k|o
+Family Hotel Chiplakoff|h|||Ferdinandova str. 88|8000||1he|21l|o
+Flora Studios Sarafovo|h|||Ангел Димитров 90A|8016||211|2lb|o
+Fors|h||||||1hm|24i|o
+Green Fort|h||||||36b|44a|o
+Guest House Fotinov|mh|||К. Фотинов 22|||1hv|24e|o
+Helena resort 2|h||||||362|436|o
+Horizont|h||||||369|43h|o
+Hotel Blue Pearl|h||||||2zy|3yi|o
+Hotel Coloseum|h||||||302|3y5|o
+Hotel Gran Via|h||||||1ix|25q|o
+Hotel Iberostar|h||||||30r|3y4|o
+Hotel Neptun Beach|h||||||30u|3yl|o
+Hotel Viand|h||||||2zt|3yc|o
+Joy|h||||||30u|3xd|o
+Kiparisite|h|4|||||361|43h|o
+Krim|h|3|||||369|42q|o
+MM boutique hotel|h|||Бургас, бул. Сан Стефано 129|8001||1ki|240|o
+New Star residence|mh|||Александър Батенберг 26|8000||1hf|25u|o
+Old house hostel|h|||Софроний 2|||1ho|255|o
+Prestige Fort|h||||||35m|46n|o
+Samuil Apartments|h|||Цар Самуил 46|||1jr|21v|o
+Seaman's house|mh||||||1h7|24f|o
+St. Anthony|mh|||Венера 6|||36b|42z|o
+Sunny Bay|h||||||35s|43p|o
+Sunrise Complex|h||||||35z|435|o
+Tedy|h||||||36e|44i|o
+The Hug Center - Velolobby Hostel - Evgeny|ah||||||1qf|21c|o
+The Old House|h||||||36g|44z|o
+Villa Mare|h||||||30m|3xe|o
+Villa Michele|h|3|||||36f|435|o
+Villa Nami|h|3|||||36h|42v|o
+Vip Villa 5|h||||||35k|432|o
+Vip Villas & Apartments|h|5|||||35m|434|o
+Авеню Делукс|h|||Транспортна 53|||1rj|1yi|o
+Булаир|h|3|||||1h7|24v|o
+Бургас|h||||||1hb|23o|o
+България|h|4||Александровска 21|8000||1hm|23z|o
+Вила Акула|mh||||||16j|2n0|o
+Вила Лазур|h||||||36o|42w|o
+Вила Стела|h||||||36c|42v|o
+Вила рай|h||||||36l|43g|o
+Върли бряг|ah||||||16j|1ho|o
+Гранд хотел & СПА Приморец|h|5|||||1gz|25n|o
+Драма|h||||||1ka|21s|o
+Жерави|h||||||2zu|3y1|o
+Замъкът|h||||||20c|2id|o
+Иванов|mh|||Черно море 35|||204|2ih|o
+Искър|h||||||2zu|3xf|o
+Колизеум|h||||||301|3yd|o
+Лагуна парк|h||||||30h|3xp|o
+Лазур|mh||||||1lj|241|o
+Лилия|h||||||30e|3xb|o
+Люба - Ева|h|3|||||36f|432|o
+Малка манастирска сграда|mh||||||1aq|2q5|o
+Мена Палас|h||||||304|3xa|o
+Олимп|h||||||30f|3y2|o
+Планета|h||||||300|3xm|o
+Свежест|h||||||30p|3xa|o
+Семеен хотел Пеликан Бургас|h|||Пеликан 3|8002||1gn|1x1|o
+Сливница|h||||||1i5|213|o
+Стаи за гости|mh||||||1am|2q4|o
+Трилогия С1|h|||Александровска 59|8000||1i2|23r|o
+Хотел Астория|h|||Св. Св. Кирил и Методий 40|||1j1|24x|o
+Хотел Опера|h|3|||||1j8|222|o
+военен хотел|h||||||1ih|22k|o
+х-л Авеню|h|3|||||1rl|1yl|o
+х-л Сезони|h||||||1h3|217|o
+х-л Фаворит|h||||||1pz|22h|o
+хотел Вега|h||||||1h8|20s|o
+Appartement touristique (nom non renseigné)|ap||||||2zx|3y2|mo
+Hôtel (nom non renseigné)|h||||||35f|46e|mo
+Hôtel (nom non renseigné)|h||||||35m|436|mo
+Hôtel (nom non renseigné)|h||||||2zx|3yh|mo
+Maison d'hôtes (nom non renseigné)|mh|3||Сатурн|||36e|42v|mo
+Апартамннты Луксор|ap|||Адам Мицкевич 5А|||1jr|25l|mo
+Кандински Резиденс|ap|4|||||1jq|25q|mo
+Коллизеум 2|ap||||||2zx|3y2|mo

@@ -1,0 +1,15 @@
+@bg_batak|41.6|24.0|bg|Батак
+Guesthouse Batak|mh||4|Братя Ванчеви 1|||2nm|1p1|o
+Heat|h||||||3bq|2b3|o
+Лаго|h||||||3c6|2c4|o
+Мотел "Синия кайнак"|mo||||||3fb|2cw|o
+Почивна база „Беглика” на НЕК|h||||||1ra|ze|o
+Рай|h|1|||||1ng|uu|o
+Синият залив|ah||||||1nn|w2|o
+Хотел "Биовет"|h||||||3b2|2d4|o
+Хотел "Домейн Пещера"|h|3|||||3ft|2cs|o
+Хотел "Наги"|h||||||3fe|2cy|o
+Chalet (nom non renseigné)|ch||||||19w|14f|mo
+Chalet (nom non renseigné)|ch||||||1aj|14g|mo
+Hôtel (nom non renseigné)|h||||||2n0|1o1|mo
+Villa Victory|ch||||4580||1x8|wt|mo

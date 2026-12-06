@@ -1,0 +1,109 @@
+@bg_svetivlas|42.6|27.6|bg|Свети Влас
+Sveti Vlas Hotel|h|2|45|Лозарска 4|8256||ve|16q|o
+Hotel Tanita|h|2|13|Русалка 25|||uz|1ak|o
+Afrikana|h|3|||||um|176|o
+Andalucia Beach|h|4|||||sg|1ml|o
+Aqua Dreams|h||||||uq|15g|o
+Atrium Beach|h|4|||||sd|1md|o
+Berlin Beach Hotel|h|3|||||ug|187|o
+Bona Dea|h||||||ve|18n|o
+Cactus|h||||||tj|1cq|o
+Casa Real|h|||Пирин 2|8256||ud|15c|o
+Cesar Palace|h||||||su|1ip|o
+Chapara|h|2||Цар Симеон 13|8256||vl|17q|o
+Chris|h||||||vu|17w|o
+Corona|h||||||ui|19s|o
+Crown Fort Club|h||||||ta|1hn|o
+Eden, family hotel|h|3|||||ui|18m|o
+Emona Park Hotel|h||||||vr|26u|o
+Eraclea Pontica Club Hotel|h||||||w4|272|o
+Fantasy|h|3|||||u5|13s|o
+Gallery Suites|h||||||uu|168|o
+Garden of eden|h||||||tz|1dj|o
+Helios|h||||||up|16l|o
+Hotel Dirossi|h||||||w4|17q|o
+Kambani 3|h||||||ub|1bq|o
+Katrin|h||||||wb|17z|o
+Larissa|h||||||v8|173|o
+Lia|mh||||||v0|1a4|o
+Luxor|h||||||va|14a|o
+Magic Dreams|h||||||v9|14r|o
+Messambria Fort Beach|h||||||sr|1l5|o
+Mistral 2|ah||||||ud|18g|o
+Negresko|h|4|||||ud|1m4|o
+Panorama Bay 2|h||||||ut|16d|o
+Panorama Dreams|h||||||ut|145|o
+Paradise Beach|h||||||t0|1jd|o
+Paradise Dreams|h||||||up|15u|o
+Premier Fort|h||||8240||uj|13w|o
+Privilege Fort Beach|h||||||sl|1lq|o
+Rainbow|h|||Раковина 3|||vb|16b|o
+Royal Bay|h|4|||||t3|1oo|o
+Royal Castle|h|5|||||tj|1mq|o
+Royal Palm|h||||||uq|15p|o
+Royal park|h|4|||||sq|1mq|o
+Santorini family hotel|h||||||uf|19p|o
+Sea Wind|h||||||uc|14m|o
+Sineva del Sol|h||||||ui|178|o
+Sky dreams|h||||||uq|14v|o
+Sun Palace|h||||||ud|199|o
+Taliana Beach|h||||||so|1lf|o
+VIP House|h||||||u7|19g|o
+Val & Kate|h||||||v1|17z|o
+Vega|h||||||u6|1af|o
+Vega Village|h||||||uc|1ac|o
+Venera|h|2|||||ul|177|o
+Villa Alessandra|mh||||8252||w8|26b|o
+Voya Beach Resort|h|5||Пирин 12|||u7|165|o
+Бадемите|h||||||u8|19s|o
+Бел вю|h||||||un|17d|o
+Блу скай|h||||||ue|17d|o
+Вила Емона|h||||||vz|273|o
+Воденицата|h||||||uq|1ab|o
+Генада|h||||||uh|19d|o
+Диамант|h||||||u1|1b6|o
+Етъра|h||||||u3|1d4|o
+Етъра 3|h||||||u8|1cs|o
+Зорница Сендс СПА|h|5|||||sa|1m0|o
+Ирис бийч|h||||||ud|18u|o
+Камбани 2|h||||||uh|1bq|o
+Компас|h||||||un|1av|o
+Консул|h|||Русалка 162|||ul|1bs|o
+Къща за гости Света Татяна|mh|||Ела 10|||u1|1cl|o
+Лагуна|h||||||vd|18a|o
+Лазур|h||||||u9|1b4|o
+Лазур II|h||||||uf|1b3|o
+Менчев|h|2|||||uv|18h|o
+Мистрал 2 Влас|h||||||uf|18b|o
+Морски фар|h||||||ul|16a|o
+Общежитие|ah|1|||||un|1m4|o
+Примасол Синева Бийч|h||||||u9|17h|o
+Примасол Синева Парк|h||||||ue|178|o
+Ред форт|h||||||u2|1cm|o
+Триумф|h||||||ug|1at|o
+Фешев|h||||||vc|16e|o
+Хотел „Александра“|h||||||uw|1a9|o
+Шато Несебър|h||||||ub|1am|o
+арена2|h||||||ug|1bw|o
+вила Мирела|mh||||||vf|19s|o
+горска барака|ah||||||19z|16i|o
+дейзи блу|h||||||wd|15n|o
+зелен рай|h||||||ug|16s|o
+колхида|h||||||v1|1a7|o
+лариса|h||||||v9|170|o
+св.Татяна|h||||||tv|1cl|o
+сеа дриймс|h||||||v6|16v|o
+сиана|h||||||uu|16v|o
+синя къща|ah||||||wa|16g|o
+сънрайз|h||||||uy|17b|o
+червена игуана|ah||||||we|163|o
+южни нощи|h||||||tv|1cn|o
+Hôtel (nom non renseigné)|h|3|50||||um|171|mo
+Beachfront Havana Apartment|ap||3|Крайбрежна 5|8256||u9|17w|mo
+Bratanov Siana 5 apartments|ap||||||ut|172|mo
+Chalet (nom non renseigné)|ch||||||uk|27q|mo
+Hôtel (nom non renseigné)|h||||||tt|1an|mo
+Hôtel (nom non renseigné)|h||||||wb|17y|mo
+Hôtel (nom non renseigné)|h||||||sj|1lh|mo
+Marisolay Apartments|ap|||Бор 30|8256||uc|19d|mo
+Olympic apartments|ap||||||uy|174|mo

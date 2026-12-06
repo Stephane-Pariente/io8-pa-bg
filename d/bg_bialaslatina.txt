@@ -1,0 +1,6 @@
+@bg_bialaslatina|43.3|23.6|bg|Бяла Слатина
+Зора|h|||Ангел Йошков 6|3240||zd|175|o
+Сарая Макади|mo|||Захари Стоянов 3|3200||1cf|2ne|o
+Хотел "Яцин"|h||||||1gt|3ov|o
+Hôtel (nom non renseigné)|h||||||1hp|3p1|mo
+Motel (nom non renseigné)|mo||||||1cw|2mf|mo

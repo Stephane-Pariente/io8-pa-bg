@@ -1,0 +1,13 @@
+@bg_panichishte|42.1|23.1|bg|Panichishte
+Algara|h||8||||189|1id|o
+103 View Park Hotel & SPA|h||||2650||1a6|1iv|o
+Edelvais|h||||||19y|1jb|o
+Hunting Residance|h||||||19r|1jk|o
+Magnoliya|h||||||19v|1j2|o
+Бор|h||||||1a6|1hd|o
+Вила Ема|h||||||19y|1ic|o
+Енергоремонт|h||||||19w|1hg|o
+Панорама|h||||||1ae|1i0|o
+Почивна станция на БДЖ|h||||||18g|1ih|o
+Рила шато|h||||||19c|1io|o
+Теменуга|h||||||19u|1h6|o

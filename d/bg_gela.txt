@@ -1,0 +1,15 @@
+@bg_gela|41.5|24.3|bg|Гела
+Hotel Gela and Spa|h|4|10||||15a|22c|o
+House gaetana|h|||krastio gaidov 6|||1dd|287|o
+James|mh||||||1dl|26x|o
+Panorama|mh||||||16x|219|o
+Вила Тишина|h||||4838||136|22r|o
+Елена|mh||||||1dp|26u|o
+Калина|h||||||1du|26e|o
+Лефтеровата къща|mh||||||1le|21w|o
+Мария|mh||||||1dt|26r|o
+Рок Спалня Мугла|mh||||||wc|1hf|o
+Стаи за гости Василка|mh||||||1dw|26j|o
+Eco Farm / Villa Aida, Gela village|ch||||||13l|22u|mo
+Villa "Beevski"|ch||||||17l|227|mo
+Вила Орлово Гнездо|ch||||||13g|23b|mo

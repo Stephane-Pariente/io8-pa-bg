@@ -1,0 +1,4 @@
+@bg_granitovo|41.9|26.4|bg|Гранитово
+Stara Elena|mh||5|Ninth of September Street, Granitovo 25|8740||1jh|118|o
+Хижа "Дрънчи дупка"|mh||||||153|11f|o
+Hôtel (nom non renseigné)|h||||||19q|sw|mo

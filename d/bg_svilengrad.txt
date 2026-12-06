@@ -1,0 +1,14 @@
+@bg_svilengrad|41.6|26.0|bg|Свиленград
+Хестея|h|3|11|Камчия 2|6500||19c|1nc|o
+Ради Инн|h||6|Христо Шишманов 14|6500||1an|1jz|o
+Altunhan Hotel|h||||||1ab|1jg|o
+George Family Hotel|h||||||1a9|1jj|o
+Hotel Central|h||||||1a9|1jd|o
+Parish|h|||Камчия|6500||199|1mt|o
+Romantica|h|||Драган Цанков 4|6500||19l|1mj|o
+Сахара|h|||Камчия 16|6500||19b|1nl|o
+Свилена|h|3|||||1ar|1j3|o
+Hôtel (nom non renseigné)|h||||||1b8|1km|mo
+Hôtel (nom non renseigné)|h||||||183|1mh|mo
+Hôtel (nom non renseigné)|h||||||1bb|1h3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1qj|2sx|mo

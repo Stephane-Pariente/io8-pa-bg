@@ -1,0 +1,260 @@
+@bg_varna|43.0|27.4|bg|Варна
+GRIFID Noa|h||500|Варна|9007||2am|4zp|o
+Aquahouse Hotel & Spa|h|5|411||9006||1rk|4q3|o
+Интернационал|h|5|325||||26s|4yk|o
+Campus 90|h|4|190|bulevard "Tsar Osvoboditel" 90|9000||1on|3xj|o
+Зора|h|2|160||||29x|4ye|o
+Prestige Deluxe Hotel Aquapark Club|h|4|156|Golden Sands|9007||27w|4yb|o
+Detelina|h|3|119||||217|4up|o
+Международен дом на учените "Фредерик Жолио-Кюри"|h|3|97||||1s7|4py|o
+Аслан Голд Хотел|h|3|62|бул. Съборни 42|9000||1l8|3xc|o
+Романс|h|4|59||9006||1sn|4pg|o
+Fiesta|h|3|46||||21n|4va|o
+Творчески дом на БАН - Варна|h||45|к.к. "Чайка", спирка Журналист|||21a|4vg|o
+Фамили Суитс|h||36||9006||1sk|4pk|o
+Hotel Victoria Varna|h|3|25|Хан Маламир 6|9000||1mc|3vj|o
+Divesta|h||20|Христо Самсаров 1|9000||1l5|3x3|o
+Албиция|h||18||||13o|45u|o
+Hotel Color|h|2|16|Рали Мавридов 23a|9000||1li|3vj|o
+Йо-хо-хостел|ah||11|Русе 23|9000||1kj|3xr|o
+Lotus Hotel & Event Center|h||9|Арх. Стефан Венедикт Попов 2|9000||1oq|4cx|o
+Дукеса|h|3|8||||1nf|46w|o
+"Мутренский" дворец|h||||||215|4wh|o
+Admiral|h|5|||||27j|4yx|o
+Allegra|h||||||277|4xk|o
+Apart-hotel Golden Line|h||||||281|4yq|o
+Aqua|h|||Девня 12A|9000||1jd|3xl|o
+Aqua View|h||||||1yy|4ui|o
+Art hotel|h||||||1ka|3yt|o
+Atlantik|h||||||1xd|4tp|o
+Bed and Book|ah||||||1l2|3zc|o
+Belle Epoque Beach|h||||||1ja|40m|o
+Centeral Hotel|h||||||27v|4xx|o
+Central|h||||||27x|4xx|o
+Complex Diva|h|3|||||1zl|4tz|o
+Dalia garden hotel|h||||||21a|4v1|o
+Diana|h||||||28k|4xz|o
+Efbet|h||||||1ki|3yn|o
+Erma|h||||||27l|4yo|o
+Excelsior|h||||||27w|4xp|o
+Finesse|h||||||1u3|4ot|o
+Flag Hostel|ah|||Братя Шкорпил 13А|||1lc|3yj|o
+Gran Ivan|h|5|||||1nu|3ux|o
+Green|h||||||1jc|3yr|o
+Green Park|h||||||28h|4y8|o
+Grifid Encanto Beach|h||||||2b4|503|o
+Grifid Hotel Arabella|h||||||26l|4ya|o
+Guest Apartments|mh||||||1x6|4t7|o
+Hostel Nomado|ah||||||1l6|3wu|o
+Hotal Pier|h||||||22s|4wu|o
+Hotel "Euxinograd"|h||||||1qm|4it|o
+Hotel Aquarelle|h||||||21n|4vp|o
+Hotel Bellevue|h||||||22l|4uo|o
+Hotel Brigatina Beach|h||||||21c|4wq|o
+Hotel Captain|h||||||21s|4vw|o
+Hotel Devora|h|3|||||1zl|4tz|o
+Hotel Einstein|h||||||20o|4vh|o
+Hotel Perfect|h|||Петко Каравелов 8|||1l6|40s|o
+Hotel Silver|h||||||21k|4vv|o
+Hotel Termal|h||||||20k|4v5|o
+Hugo|h|||Цар Самуил 5|9000||1k8|40l|o
+Ibis Styles Roomer Hotel|h||||||272|4y3|o
+Joya Park|h|4|||||27x|4xj|o
+Just Rooms & Wine|ah||||||1l4|3za|o
+Kabakum Beach Resort|h||||||20f|4vr|o
+Kristal|h||||||26t|4xd|o
+Kristal, Nisipurile de Aur|h||||||26v|4xc|o
+Maxi|h||||||1rf|4oe|o
+MiRaBelle|h||||||2as|4z1|o
+Mimosa|h||||||26w|4xx|o
+Morski Briag Hotel|h||||||21m|4wt|o
+Oscar's|ah||||||1kw|3zr|o
+Paradise Green Park|h||||||27o|4wv|o
+Party|h||||||26o|4xz|o
+Prestige Hotel & Aquapark|h|3|||||27t|4yi|o
+Regina|ah||||||1kz|417|o
+Rosslyn Dimyat Hotel Varna;Рослин Димят Хотел Варна|h|5|||||1ma|42y|o
+Royal Beach|h|3|||||21k|4wa|o
+SENTIDO Marea|h|4|||||2ar|4zz|o
+Sea Dreams Apartments|h||||||161|44z|o
+Sorbona|ah||||||1pl|41q|o
+Stone Flower|ah||||||1y8|4tj|o
+Summerhouse Seaempress|ah||||||1uj|4ok|o
+Sunray Guest House|mh|||Sirma Voyvoda Street 63|9010||1ps|49m|o
+Sunrise|h||||||27o|4xy|o
+Tetida|mh|2|||||21j|4wc|o
+The Colony|mh||||||1zo|4sv|o
+Varna Garden View Apartment|h||||||1no|4bj|o
+Vili|mh||||||1s1|41v|o
+Villa Chinka|h||||||1s5|4qo|o
+Villa Maria|mh||||||1p8|4ei|o
+Villa Mediterra|mh|||Киро Меразчиев 54|||1ze|4td|o
+Village Resort Maxim|h||||||21h|4v3|o
+Авокадо|ah|||бул. Мария Луиза 31|9000||1la|3yr|o
+Аврора|mh||||||1zq|4sy|o
+Аврора|h||||||1rq|4nq|o
+Адмирал|h||||||1tp|4qi|o
+Азалия|h|4|||||1u3|4r0|o
+Аква Лазур|h||||||1u4|4qi|o
+Аквариус|mh||||||1qe|4ne|o
+Акгюн|h||||||1vc|3ga|o
+Албатрос|h||||||1qn|4nr|o
+Амирал|h||||||1no|47c|o
+Амфора|h||||||1qc|4my|o
+Антон Иванов|mh|||бул. Княз Борис I 256|||1pq|4gu|o
+Апартхотел Onda Coral Residence|h||||||1oq|4bv|o
+Арабела|h||||||277|4ye|o
+Арсенал|h||||||12t|44v|o
+Астор Гардън|h|5|||||1s7|4qd|o
+Барите|mh|3|||||280|1p7|o
+Батова|mo||||||2m6|3hv|o
+Бенвита|h|3|||||21c|4w9|o
+Бендита Маре|h||||||2a8|4z6|o
+Берлин Парк|h||||||2b1|4zk|o
+Болеро|h|4|||||29k|4z3|o
+Бона Вита 2|h||||||1yq|4to|o
+Бриз|h||||||2a8|4yv|o
+Бриз 3|h||||||1ob|4bq|o
+Бриз-2|h||||||1ob|4cd|o
+Брилянс|h|||бул. Княз Борис I 143|||1oj|4bc|o
+Варна Дом Ковины|mh|||Янко Славчев 13|||1wq|4sa|o
+Варна Палас|h||||||1xe|4u1|o
+Вежен|h||||||21i|4vn|o
+Вентура|h|||Мара Тасева 16|9003||1ez|3ug|o
+Вила Дива|h|||Ален Мак|||205|4t8|o
+Вила Пиеро|mh|||47-ма 18|9000||1re|4nk|o
+Вилла Рома|h||||||1mm|46b|o
+Гагарин Хаус|ah|||Михаил Колони 5|||1kj|3zv|o
+Геолог **|h|2|||||1u3|4ok|o
+Голден Бийч|h|4|||||29s|4z0|o
+Голдън Тюлип|h||||||1km|3wc|o
+Голдън Тюлип Варна|h|||Бул. “Христо Ботев” 3А|8000||1kk|3wf|o
+Гранд Хотел Варна|h||||||1r7|4pd|o
+Гранд хотел Лондон|h|5||Мусала 3|||1ke|3z1|o
+Дана Палас|h||||||284|4xy|o
+Делфин|h||||||1qy|4pz|o
+Делфин|h||||||1yx|4tx|o
+Делфин Марина|h|4|||||1qw|4q8|o
+Джаки|mh||||||1nx|45b|o
+Димитрови|mh||||||2fe|4i8|o
+Днф|h||||||1l0|3xy|o
+Европа|h||||||1ui|4r2|o
+Екзотика|h||||||216|4w1|o
+Еко-Комплекс Извори|h||||||2e9|31n|o
+Естрея Палас|h||||||1rx|4pl|o
+Естрея Резиденс|h||||||1s4|4pj|o
+Етнографски комплекс "Калимански хан"|h||||||25i|2gx|o
+Журналист - комплекс 1|h||||||20r|4w4|o
+Заря|h||||||1z4|4to|o
+Здравец|h||||||27o|4ya|o
+Златен рог|h||||||28w|4xg|o
+И&и|mh||||||1uf|3uy|o
+Иванчов хан|h||||||1sz|4p2|o
+Казабланка|ah||||||1kg|3y2|o
+Камелия|h||||||1ok|4bn|o
+Капитол|h|4|||||1lm|41d|o
+Классик|h||||||1nj|47u|o
+Комитово ханче|h||||||1qd|3lx|o
+Комплекс "Изворите"|h||||||2e3|31q|o
+Космос ****|h|4|||||1tu|4pk|o
+Лебед|h||||||1qw|4pf|o
+Лилия|h||||||29s|4zh|o
+Луна|h||||||2ad|4zm|o
+Людо|h||||||1b0|411|o
+Люляк|h||||||28d|4y1|o
+МВР Санаториум|h||||||1qk|4oy|o
+Мадара|h||||||275|4xa|o
+Маргарита|h|3|||||1r8|4es|o
+Марина|h|4|||||1va|4rn|o
+Маяк|h|3|||||1ts|4px|o
+Метропол|h||||||29k|4zh|o
+Мимоза|h||||||26w|4y3|o
+Модус|h|||бул. Приморски 93|9000||1kd|40s|o
+Мусала|ah|||Мусала 1|9000||1ke|3yx|o
+Наши апартаменты|mh||||||238|4vr|o
+Нептун **|h|2|||||1tx|4oz|o
+Ниагара|h||||||1wx|4id|o
+Орбита|h|2||бул. Цар Освободител 25|9000||1m5|40r|o
+Палас|h|5|||||1vy|4s3|o
+Палитра|h|3|||||1l9|3uu|o
+Палм Бийч|h||||||2a2|4zj|o
+Панорама|h|4|||||1j3|40g|o
+Перла|h||||||26w|4x5|o
+Персей|h||||||1oh|4cm|o
+Плаза|h|3|||||1kw|40s|o
+Полски почивен дом|h||||||1ub|4qw|o
+Почивна база БНБ|h||||||1tz|4qn|o
+Почивна база РВД "Елина"|h||||||1u6|4qu|o
+Почивна станция "Дружба"|h||||||1qc|4nq|o
+Почивна станция Автомагистрали|h||||||1v5|4qt|o
+Почивна станция Енерго 1|h||||||1v0|4qn|o
+Почивна станция МВР|h||||||1qg|4og|o
+Прибой|h||||||12i|45n|o
+Прилив|mh||||||1u0|4p2|o
+Приселски рид|mh||||||w7|383|o
+Рай|h||||||1z7|4ua|o
+Русалка|h||||||1rd|4p0|o
+Санта Марина|h|2||Баба Рада 28|||1kn|40o|o
+Сатори|mh||||||1vg|4qf|o
+Свети Петър|h||||||1qm|4nm|o
+Семеен Хотел "Зеленика"|mh|||Зеленика 151|9003||1aq|40o|o
+Семейный отель "Джоя"|mh||||||1b2|40t|o
+Сириус бийч|h||||||1t1|4qt|o
+Славей|h||||||275|4xw|o
+Соларис|h||||||1qg|4nf|o
+Спа-хотел Орхид|h||||||23g|4wf|o
+Сплендид|h|4||Братя Шкорпил 30|9000||1l6|3xy|o
+Спорт-палас|h|3|||||22r|4wh|o
+Странджа|h||||||227|4we|o
+Темида|h||||||20r|4uw|o
+Траката|h||||||1pv|4gj|o
+Трезор|h|||Д-р Христина Хранова 2|9010||1o5|4aa|o
+Трите делфина|h||||||1je|3ym|o
+Флагман|h||||||1tg|4qp|o
+Фрегата ****|h|4|||||1u6|4q7|o
+Хармония|h||||||1r0|4ns|o
+Хижа Петрича|h||||||16p|1v3|o
+Хоризонт|h||||||2ag|4yz|o
+Хостел Централ|ah|||Стефан Стамболов 15|9000||1kr|40c|o
+Хотел "Ванила/Ванилия"|h|||ул. „Прибой-1-ва", 9021 Fichoza|9021||17z|43z|o
+Хотел «Роял» 1905|h|||Хан Омуртаг|||1ji|3z2|o
+Хотел Графит|h|||бул. Княз Борис I 65|9000||1lo|40y|o
+Хотел Охрид|h|3||Солун 2|9010||1km|3wt|o
+Хотел Приморски|h||||||1sm|4q1|o
+Хотел Ривиера Бийч II|h||||||237|4xg|o
+Чайка|h||||||1t5|4ql|o
+Черно море|h|||бул. Сливница 33|9000||1kw|40f|o
+комплекс "Наздраве"|h||||||216|4iu|o
+х-л Кабакум|h||||||207|4to|o
+хижа Ветеран|h||||||13v|45u|o
+язовир Николаевка бунгала|mh||||||2u3|28v|o
+Kabakum Sea View|ap||5|Боян Бъчваров 82|9007||1yo|4up|mo
+Апартамент Pink & Blue - 2BDR с балкон - Wi-Fi|ap||3|27-ми юли|9000||1kr|3zz|mo
+Happy Beach Rooms|ap||2|Priboj 151 A|9021||13o|45y|mo
+Апартаменти Бутик Хоум|ap||2|Кестените, местност Траката|9000||1r6|4hl|mo
+Appartement touristique (nom non renseigné)|ap||||||1wy|4uh|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1p1|49x|mo
+Cathedral view|ap||||||1le|3x9|mo
+Hôtel (nom non renseigné)|h||||||283|1oz|mo
+Hôtel (nom non renseigné)|h||||||2m6|3sn|mo
+Hôtel (nom non renseigné)|h||||||1oi|4b0|mo
+Hôtel (nom non renseigné)|h||||||1o7|4a2|mo
+Hôtel (nom non renseigné)|h||||||1u4|4r0|mo
+Hôtel (nom non renseigné)|h||||||1tb|4q7|mo
+Hôtel (nom non renseigné)|h||||||216|4wh|mo
+Hôtel (nom non renseigné)|h||||||21n|4vs|mo
+Hôtel (nom non renseigné)|h||||||1zt|4st|mo
+Hôtel (nom non renseigné)|h||||||1qo|1fp|mo
+Hôtel (nom non renseigné)|h||||||23c|4xh|mo
+Hôtel (nom non renseigné)|h|||Стефан Стамболов 29|9000||1km|40l|mo
+Hôtel (nom non renseigné)|h||||||23p|4ut|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1m6|3w5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1b8|42z|mo
+Motel (nom non renseigné)|mo||||||211|4uh|mo
+Panorama apartment|ap|||Дрин 1|||1mh|3xf|mo
+Skyline Apartments|ap||||||1x5|4tk|mo
+Апартамент Pink & Blue - с балкон - Wi-Fi|ap|||27-ми юли 11|9000||1kr|3zy|mo
+Апартамент МОНИ|ap|||Шейново 16|9000||1ks|3yy|mo
+Аренда апартаментов Михаил Квартиркин|ap|||Д-р Любен Лазаров 72|9000||21k|4w6|mo
+Варвара Хаус|ap|||Проф. Петър Николов 1|||20y|4uz|mo
+Детски лагер|ch||||||1az|44z|mo

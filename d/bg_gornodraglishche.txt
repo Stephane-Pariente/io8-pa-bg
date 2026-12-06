@@ -1,0 +1,10 @@
+@bg_gornodraglishche|41.8|23.3|bg|Горно Драглище
+Deshka Guest House|mh|||1-ва 46|||14v|1m2|o
+Farmhopping Village|h||||||1bc|1cd|o
+Бор|h|1|||||1wh|1qi|o
+Конде|h||||||1vm|1r7|o
+Къща Дешка|mh|||1-ва 46|||14v|1m0|o
+Руди|h|||1-ва 15|2797||15h|1ln|o
+УОБ "Семково" - УАСГ|h||||||1wu|1qn|o
+УСОБ "Семково" - ТУ-София|h||||||1wk|1r3|o
+Maison d'hôtes (nom non renseigné)|mh||||||1rq|24q|mo

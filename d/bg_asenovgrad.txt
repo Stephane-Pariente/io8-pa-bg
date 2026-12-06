@@ -1,0 +1,23 @@
+@bg_asenovgrad|41.8|24.6|bg|Асеновград
+Alexander|h||||||1q2|2b6|o
+Avalon|h|||Иван Вазов 2|4252||158|2r6|o
+Elegance|h||||||1no|21v|o
+Hotel Color|h||||||1m4|25j|o
+Hotel Tsarevets|h|||Tsarevets 8|||1ls|23g|o
+ViK 2000|h||||||2ln|2wz|o
+Високата пещ|mo||||||1g4|24l|o
+Двата Бряста|h||||||1ne|1xg|o
+Еко-хотел|h||||||146|1z6|o
+Елен|mh||||||1i2|1pt|o
+Магия на Родопите|h|||80 Osvobozhdenie street, 4251, Болгария 80|||148|1xf|o
+Оги|h|3|||||1md|1us|o
+Сани|h||||||1or|20x|o
+Св. Неделя|mh||||||1ij|1pn|o
+Хотел Вили|h||||4258||15w|2qk|o
+Хотел Стари Времена|h||||||1kf|23o|o
+Хотелски Комплекс Космос Асеновград|h|||Съединение 18|||1l6|23s|o
+Чифлика|h||||||1nk|1xh|o
+къща Лясково|mh||||||1ib|1oq|o
+Hôtel (nom non renseigné)|h||||||1nd|1xh|mo
+Motel (nom non renseigné)|mo||||||2l0|3ld|mo
+Горски Кът|ch||||||1hz|18e|mo

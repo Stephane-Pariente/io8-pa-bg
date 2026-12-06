@@ -1,0 +1,9 @@
+@bg_bozhichen|43.5|25.7|bg|Божичен
+Hotel Complex Monastery|h||||||1ez|1ze|o
+Вила Ангел|mh||||||18d|2a8|o
+Къща за гости Авлига|mh|||Янтра 2|||1oz|1z0|o
+Седем поколения|h||||||1mi|vx|o
+Appartement touristique (nom non renseigné)|ap||||||1me|10v|mo
+Cbeti Teodor - chilie|ch||||||1jl|2a6|mo
+Gramovets - chilie rupestră|ch||||||1fh|2a2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1f4|1z7|mo

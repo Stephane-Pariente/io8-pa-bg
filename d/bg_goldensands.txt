@@ -1,0 +1,7 @@
+@bg_goldensands|43.2|27.9|bg|Golden Sands
+Berlin Golden Beach Hotel|h|4|438||9007||s3|15j|o
+Berlin Golden Sands|h||||||rw|15e|o
+Poseidon Villas|h||||||t5|14n|o
+Берлин|h||||||ry|15g|o
+Златен Бриз с. Осеново|mh||||||w8|t6|o
+вила Руми|mh||||||yv|te|o

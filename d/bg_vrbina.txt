@@ -1,0 +1,5 @@
+@bg_vrbina|41.3|24.8|bg|Върбина
+Хотел Върбински мост|h||10|местност Реката, 4921|||20h|1c2|o
+Комплекс „ИЗВОРА"|h||||||1rl|v9|o
+Hôtel (nom non renseigné)|h||||||1j5|139|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1we|23l|mo

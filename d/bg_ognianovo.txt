@@ -1,0 +1,19 @@
+@bg_ognianovo|41.4|23.6|bg|Огняново
+Royal Valentina Castel|h||25||2947||1mv|1iz|o
+Family Hotel Sharkov|h|||Иван Вазов 15|2947||1n4|1hb|o
+ReyCastle|mh||||||110|2mk|o
+The Secret Garden|mh||||||1mx|1gd|o
+Therma Vitae|h|||ул Канина|2947||1pb|1j3|o
+Valentina Castle|h||||2947||1n1|1iq|o
+Бохема|h|3||Горни бани 26|2947||1pb|1kd|o
+Бялата къща|mh|||Иван Вазов 3|||1n2|1hq|o
+Вила рай|h||||||1og|1if|o
+Елис|h|2|||||1pd|1k9|o
+Къща за гости “Близнаците”|mh||||||12b|2m0|o
+Къщи край водата|h||||||1nc|1i2|o
+Туин Хаус|mh|||Иван Вазов 27|||1n3|1gu|o
+Хотел Елеганс Спа с. Огняново|h|||ул. Горни бани 9 9|2947||1nf|1i0|o
+Хотелски комплекс Делта|h||||||1pe|1kw|o
+Чинара|h||||||1n7|1hb|o
+Hôtel (nom non renseigné)|h||||||1ni|1i1|mo
+Hôtel (nom non renseigné)|h||||||1pi|1l1|mo

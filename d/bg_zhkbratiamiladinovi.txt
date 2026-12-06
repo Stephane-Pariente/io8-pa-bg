@@ -1,0 +1,7 @@
+@bg_zhkbratiamiladinovi|42.4|27.3|bg|ж.к. Братя Миладинови
+prestige|h|||Перущица 41|||uo|1bv|o
+Космос|h|3|||||uk|1am|o
+Мираж|h||||||wn|18e|o
+Хотел Аква|h|||Демокрация|||uw|1ai|o
+Хотел Милано|h|3|||||xk|1aq|o
+Maison d'hôtes (nom non renseigné)|mh|||105б|||ur|1cn|mo

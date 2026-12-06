@@ -1,0 +1,56 @@
+@bg_pamporovo|41.5|24.5|bg|Пампорово
+Villa Kometa|h||12||4850||153|1ih|o
+Complex Monastery 2|h||||||195|1fo|o
+Elina|h||||||16q|1kh|o
+Finlandia|h|4|||||152|1ke|o
+Forest Nook Villas|mh||||4700||10q|1kk|o
+Forest nook|h||||||18v|1hr|o
+Green life|h||||||14i|1if|o
+High Five Villas - Вили под наем - Пампорово|mh|||Дуневски ливади, 4870 Пампорово, Болгария|||16m|1gq|o
+Kamelia|h||||||149|1hg|o
+Murgavets Hotel|h||||||17u|1ib|o
+Murgavets grand|h||||||17t|1ic|o
+Panorama|h||||||154|1io|o
+Perelic|h||||||181|1iw|o
+Perla|h||||||15c|1im|o
+Prespa Hotel|h||||||17h|1i6|o
+Rhodopa House|h||||||18x|1fv|o
+Sunny Hills|h||||||14x|1ij|o
+Vila arfa|h||||||195|1kp|o
+Вили Амампури|h||||||w2|1o1|o
+Военен почивен дом Пампорово|h||||||16d|1j7|o
+Енерго|h||||||11h|1ku|o
+Замъка|h|3|||||14c|1ia|o
+Замъка 3|h|3|||||14f|1ib|o
+Комплекс Гранд Манастира|h|||Пампорово|||136|1gn|o
+Комплекс Орлица|h||||||142|1j5|o
+Крива Река|mo||||||yf|184|o
+Крис|h||||||15u|120|o
+Лапландия|h||||||137|1gx|o
+Малина вили|h|2|||||16k|1fg|o
+Малина хотел|h|5|||||16r|1fc|o
+Манастира|h||||||13d|1gv|o
+Никен|h||||||17n|1e4|o
+Орловец|h|5|||4870||17z|1jb|o
+Орфей|h||||||16k|1i4|o
+Пампорово|h||||||175|1h3|o
+Перелик Палас|h|4|||||14q|142|o
+Рецепция|h||||||16k|1fg|o
+Родопска перла|h||||||192|1ft|o
+Св. Елена|h||||||14z|13d|o
+Стената|h||||||13b|1gm|o
+Творчески дом на БНТТ|h||||||18x|1fk|o
+Хармония|h||||||16a|1j5|o
+Хотел Дафовска|h||||4870||17z|1j5|o
+Apartment in Elit Pamporovo|ap||2||4870||16o|1gw|mo
+Appartement touristique (nom non renseigné)|ap||||||17w|1iz|mo
+Hôtel (nom non renseigné)|h||||||195|1fk|mo
+Hôtel (nom non renseigné)|h||||||13d|1gw|mo
+Hôtel (nom non renseigné)|h||||||18t|1ha|mo
+Iceberg|ap||||||15b|1hq|mo
+Maison d'hôtes (nom non renseigné)|mh|||21|||15z|1ff|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16i|1fw|mo
+Royal House Apartments tmf|ap||||||17b|1ho|mo
+Snowy dreams apartments Pamporovo|ap||||||15g|1hq|mo
+Замъка 2|ap|3|||||14c|1ie|mo
+Невада|ap|3|||||14x|1ig|mo

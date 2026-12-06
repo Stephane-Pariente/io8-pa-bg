@@ -1,0 +1,118 @@
+@bg_primorsko|42.1|27.5|bg|Приморско
+Belitsa|h|3|174|Стара планина 8|8180||1bj|1xx|o
+Allure|h||||||15y|1xb|o
+Ancora Beach|h||||||1cb|1y9|o
+Anita|h|||Бриз 21|8180||1at|1zp|o
+Ask|h||||||1cb|1xb|o
+Ask 2|h||||||1cc|1x8|o
+Belvedere Alexandria Club|h||||||1ay|1yx|o
+Buena Vista|h||||||19w|1xr|o
+Eva|h|3|||||1ba|1zf|o
+Extasy|h|||Георги Кондолов 17a|8200||1ar|1zb|o
+Forest Beach|h|4|||||14x|1xg|o
+Golden Lion|h||||||1b5|1za|o
+Green Paradise II|h||||||19w|1wa|o
+Haus am Meer|mh|||Бриз 1|||1af|20v|o
+Hotel Belvedere|h|||Бриз 17|||1ax|1yx|o
+Hotel Complex "Chernomorets"|h||||||19n|1wv|o
+Hotel Marta|h|||3-ти март 8А|||1a6|212|o
+Hotel Nadia|h|3||Опьлченска 3|||1b4|1yq|o
+Hotel Prodan|h||||||1a8|1ze|o
+Imperial|h||||||1ab|1x7|o
+Mila II|mh||||||1aa|20e|o
+North Beach|h||||||1c3|1xr|o
+Oasis|h||||||1au|1z2|o
+Orios|h|||Лотос 9|||1ce|1xm|o
+Paradise City II|h||||||17m|1wu|o
+Pearl Sunshine|h||||||1cr|1wu|o
+Penelope Hotel|h|||15|8180||1bk|1yq|o
+Perla Beach|h||||||1b2|1zh|o
+Perla Sun Park|h||||||19b|1xo|o
+Perla plaza|h|3|||||1b0|1z7|o
+Plamena Palace|h||||||1cg|1xd|o
+Plovdiv|h||||||1ak|20g|o
+Praha|h||||||1ag|209|o
+Primorsko Paradise|h||||||1a1|1xz|o
+Queen Nelly|h||||||1bv|1xl|o
+Seastar|h||||||1a3|1wf|o
+Sirena|h||||||1ad|1z3|o
+Sport Palace Apart Primorsko 2*|h||||||15k|1wd|o
+Stantsev|h||||||1av|1z7|o
+Sunarita|h|3|||||1a9|200|o
+Sunrise|h||||||1a3|1w9|o
+Sunset Villas Primorsko|mh||||||1ci|1st|o
+Tropicana|h||||||1c2|1yg|o
+Villa Seeblick|mh|||Ропотамо 2|||1ae|20x|o
+alexandria JERAVI club hotel|h||||||1bf|1z0|o
+Анестес|h||||8100||1bt|1y6|o
+Афрохрис|h||||||1a5|1y4|o
+Бисер|h|1|||||14r|1x9|o
+Васима|h||||||1br|1xd|o
+Венеция|h||||||1c7|1xz|o
+Вермона|h||||||1bj|1yh|o
+Вила Перла|h||||||1bn|1yh|o
+Владимиров|mh||||||1a6|203|o
+Гранд-хотел Приморско|h|||Иглика 38|||1c3|1y3|o
+Дара|h||||||1b4|1y7|o
+Детелини|h||||||1a6|1xx|o
+Дюни|h||||||1c8|1yb|o
+Елена|h||||||1bw|1y1|o
+Ивано|mh||||||1a8|1x8|o
+Ина|h||||||1cj|1y0|o
+Калипсо|h||||||1bt|1y0|o
+Кети|h||||||1cg|1y1|o
+Клуб Хотел Дюн|h|||Перла 30|8180||1bw|1y4|o
+Комплекс Магнолия|h||||||161|1wp|o
+Къща за гости "Мария"|mh|||Ропотамо 3|||1ab|20y|o
+Лагуна|h||||||1bt|1x8|o
+Левел|h|||Лотос|||1c7|1xk|o
+Лилия 2|h||||||1a5|20r|o
+Малина|h|||Лагуна 20|8180||1bp|1y0|o
+Малка Перла|h||||||1d2|1vo|o
+Марияна|h|||Оазис 8|8180||1bw|1x9|o
+Морска Котка|h||||||19x|20i|o
+Невен|h||||||1bu|1xf|o
+Невен|h|||Лотос 1|||1br|1y4|o
+Ореол|mh||||||1bp|1w7|o
+Перла Роял|h||||||19i|1xq|o
+Посейдон|h||||||19t|1xb|o
+Приморско Хотел Рила|h|||Надежда 1|8180||19q|1xg|o
+Ранчо Орехите|mh||||||1b0|1hr|o
+Риксус|h||||||1b5|1y4|o
+Св. Валентин|h||||||1bw|1y4|o
+Св. Димитър|h||||||1by|1xr|o
+Св. Иван|h||||||1br|1xs|o
+Св. Николай|h|||Лотос|||1c9|1xl|o
+Семеен хотел Чайка|h|||Бриз 13А|8180||1an|205|o
+Стамополу|h||||||1by|1yg|o
+Стамополу Лукс|h|||Зорница 1|8180||1br|1yi|o
+Стела|h||||||1bz|1yb|o
+Стоп|h||||||1a8|1xj|o
+Сърф|h||||||16k|1wm|o
+Темида|h|3|||||1an|1zm|o
+Хотел Calypso *** Приморско|h|||Перла 30|8180||1bk|1ym|o
+Хотел Перла Голд|h||||||1ax|1zm|o
+Хотел Приморско|h||||||1a0|1xy|o
+Хотел Сани Приморско|h|||Козлодуй 13|||1af|1xc|o
+Хотел Спектър Палас|h|||3-ти март 82|8180||1a7|1wy|o
+Хотел Тишина Резиденс|h|||Опьлченска 2|8180||1b9|1yf|o
+Цар Калоян|h||||||1an|1zg|o
+Чар|h||||||16f|1wr|o
+Южни нощи 1|h||||||19t|1xi|o
+Chalet (nom non renseigné)|ch||||||19f|1ub|mo
+Chalet (nom non renseigné)|ch||||||15c|1va|mo
+Chalet (nom non renseigné)|ch||||||14e|1vw|mo
+Chalet (nom non renseigné)|ch||||||13t|1xe|mo
+Hôtel (nom non renseigné)|h||||||19w|1xm|mo
+Hôtel (nom non renseigné)|h||||||1au|1yu|mo
+Hôtel (nom non renseigné)|h||||||1a1|21g|mo
+Hôtel (nom non renseigné)|h||||||1be|1wh|mo
+Hôtel (nom non renseigné)|h||||||16o|1wh|mo
+Hôtel (nom non renseigné)|h||||||1bv|1yg|mo
+Hôtel (nom non renseigné)|h||||||1cf|1xt|mo
+Hôtel (nom non renseigné)|h||||||1c1|1x6|mo
+Hôtel (nom non renseigné)|h||||||1bm|1xa|mo
+Hôtel (nom non renseigné)|h||||||1b9|1yf|mo
+Hôtel (nom non renseigné)|h||||||1b6|1zg|mo
+Maison d'hôtes (nom non renseigné)|mh|||Лилия 18|||1an|1zv|mo
+Апартаменти Гардения|ap||||||1bx|1wt|mo

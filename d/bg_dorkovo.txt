@@ -1,0 +1,16 @@
+@bg_dorkovo|41.9|23.9|bg|дорково
+Къща за гости ,,Доркос"|mh||7|Ст.Караджа|||13z|1ru|o
+Аква Варвара|h||||||1t4|1qb|o
+ДАФ Транс|h||||||xi|2i0|o
+Дом - паметник "Милеви скали"|h||||||1sa|15r|o
+Ливадите|h||||4400||1ej|2pa|o
+Тялото|h||||||w6|29r|o
+Хебър|h||||||vx|29v|o
+Шишарка|h||||||x1|2aw|o
+Chalet (nom non renseigné)|ch||||||15t|22k|mo
+Chalet (nom non renseigné)|ch||||||1b4|1qp|mo
+Chalet (nom non renseigné)|ch||||||11l|1bh|mo
+Chalet (nom non renseigné)|ch||||||11m|1c0|mo
+Chalet (nom non renseigné)|ch||||||125|1bx|mo
+Hôtel (nom non renseigné)|h||||||uw|2cq|mo
+Хижа "Здравец"|ch||||||1s3|16g|mo

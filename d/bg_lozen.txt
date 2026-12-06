@@ -1,0 +1,4 @@
+@bg_lozen|42.4|23.4|bg|Лозен
+Lavender Lozen|mh||||||1jb|sq|o
+Red Cross Hotel|h||||||1ic|u9|o
+Нулц - Бчк|h|||Половраг 31|1151||1ic|u8|o

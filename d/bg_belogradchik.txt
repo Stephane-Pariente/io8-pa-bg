@@ -1,0 +1,16 @@
+@bg_belogradchik|43.4|22.5|bg|Белоградчик
+Хотел "Скалите"|h|4|48||||1qh|1g1|o
+Bedrock|ah|||Хаджи Димитър 13|||1qs|1h1|o
+Castle Cottage|mh||||||1qb|1dc|o
+Dalia|mh||||||1qr|1ft|o
+Hotel 17|h|||Tsar Ivan Sratsimir 17|||1r2|1fp|o
+Madona|h||||||1qx|1h0|o
+Spa & Wellness|h||||||1qi|1g0|o
+Вила Джун къща за гости|mh|||Васил Левски 15|3900||1ji|1aw|o
+Вила Роза|mh||||||1qj|1h3|o
+Его|mh||||||1qn|1dz|o
+Елена|mh||||||1qu|1dq|o
+Здравец|h||||||1jk|18d|o
+Зора|mh|||Хайдут Велко 2|||1qn|1dq|o
+Къща за гости и вила Маркашница|mh||||3900||1ji|1cs|o
+Хан МАДОНА|mh||||||1ix|25v|o

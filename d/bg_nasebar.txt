@@ -1,0 +1,34 @@
+@bg_nasebar|42.6|27.6|bg|Nasebar
+Палма|h|3|78||||su|w1|o
+Beatris|h||||||t2|va|o
+Bellevue|h|4|||||tj|yd|o
+Boomerang Apartments 1|h||||||ta|wc|o
+Condor|h|4|||||tq|ya|o
+DIT Evrika Beach|h|4||Sunny Beach 8240|||t5|xu|o
+Heaven|h|4|||||sh|xc|o
+Hotel Riva|h|3||първа|||so|wd|o
+Imperial Palace|h|5|||||tr|yp|o
+Largo|h|3|||||sc|x1|o
+Lion 1|h||||||t2|w1|o
+Lion 2|h||||||t0|w5|o
+Menada Eden Apartments|h||||||sw|vf|o
+Palace|h|4|||||te|y6|o
+Palm Court|h||||||sy|w9|o
+Peter house|h||||||sy|wv|o
+Platinum I|h||||||st|xm|o
+Platinum II|h||||||sp|xd|o
+Regina|h||||||sf|ws|o
+Riagor|h||||||td|w2|o
+Riviera Blue|h|4|||||t4|vj|o
+Shipka|h|3|||||to|ya|o
+Slavyanski|h|3|||||tj|y4|o
+Star|h||||||sl|xj|o
+Wela|h|4|||||tb|wm|o
+iHot@l|h|4|||||sx|xb|o
+Гларус|h||||||s5|wx|o
+Еврика Бидж|h||||||t6|xb|o
+Лион Слънчев Бряг|h||||||t1|w3|o
+Рива Парк|h|4|||||si|w6|o
+Сън сити|h|3|||||t3|vw|o
+Сънни форт|h||||||sp|vy|o
+Ясен|h||||||sf|we|o

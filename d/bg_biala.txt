@@ -1,0 +1,47 @@
+@bg_biala|42.7|27.7|bg|Бяла
+"Баздарови"|mh||||||1er|1h0|o
+"Вила Галина"|mh||||||1b3|1hx|o
+"Тодорови"|mh||||||1cj|1eq|o
+Alberchi ART|mh||||||1cr|1f8|o
+Antique Palace|h||||||17b|1ix|o
+Aparthotel Sirena|h||||||1c4|1io|o
+Byala Beach Resort|h||||||1bc|1is|o
+Byala Black Sea Resort|h||||||17r|1ir|o
+Byala Solita Apartament|mh||||||1by|1gd|o
+Dimi|mh||||||1bp|1ex|o
+Elegance|mh||||||1d7|1fb|o
+Hotel Horizont|h||||||1eb|1gi|o
+Hotel Romantic|h||||||1cd|1hi|o
+Hotel Walmar|h||||||1e6|1hl|o
+Lana|h||||||18o|1hf|o
+Lycky season|h|||ул. Братя Господинови 22|||1d6|1ij|o
+Silver Beach Resort|h||||||1az|1iu|o
+Triumph Palace|h||||||1aa|1gf|o
+Vello|h||||||1cg|1g0|o
+Аморе|h||||||1b5|1hv|o
+Амфора|mh||||||1c3|1i4|o
+Вемара Клуб|h|3|||||17d|1je|o
+Димов|h||||||1b4|1i1|o
+Евински Рай|h||||||1b2|1i5|o
+Жасмин|h||||||1bt|1i6|o
+Къща за гости "Валмар"|mh||||||1e7|1hm|o
+Къща за гости "Омирос"|mh||||||1dq|1h7|o
+Къща за гости "Панайотови"|mh||||||1de|1fv|o
+Лагуна|h||||||1b8|1i2|o
+Морски рай|mh||||||1cm|1fu|o
+Почивна база|ah||||||1al|1it|o
+Релакс|h||||||1ee|1ho|o
+Сани|h||||||1b6|1ic|o
+Светлана|h||||||1at|1i0|o
+Учебен център на Прокуратурата|mh||||||1a3|1iv|o
+к-кс "Сънрайз"|mh||||||1cy|1ge|o
+Appartement touristique (nom non renseigné)|ap||||||1b8|1g0|mo
+Chalet (nom non renseigné)|ch||||||1bj|1hd|mo
+Hôtel (nom non renseigné)|h||||||1a5|1iv|mo
+Hôtel (nom non renseigné)|h||||||176|1jq|mo
+Krimski bungalows|ch||||||1bd|1fj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1me|139|mo
+Бяла Виста|ch|||Цар Ивайло 10|9101||1ax|1if|mo
+Габи-Хаус|ap|||Русалка 1|9101||18o|1jb|mo
+Сън Вилидж|ch||||||1ap|1ht|mo
+Туристическо селище "Теразини"|ch||||||1bb|1gs|mo

@@ -1,0 +1,5 @@
+@bg_petkladentsi|43.3|25.6|bg|Пет кладенци
+Formula 1|mo|3||Kolio Ficheto Str 1|||1aw|xy|o
+Magnolia|mo|1|||||1aw|vv|o
+Вила Кабакчиев|h|||ул. Чавдар войвода 9|7119||15b|1n4|o
+Hôtel (nom non renseigné)|h||||||zs|2cp|mo

@@ -1,0 +1,11 @@
+@bg_etropole|42.5|23.8|bg|Etropole
+Etropol|h||||||2kb|1ig|o
+The Bunovo House|mh||||||1nv|z7|o
+Етрополия|h||||||2kj|1ig|o
+Йотин|h||||||1hd|1gm|o
+Комплекс Мутафчиев|h||||||18c|1z2|o
+Оазис|h||||||2ks|1i3|o
+Хостел Етрополе|ah||||||2gh|1ge|o
+Хотел Еверест|h|||Крайградски парк|2180||2j0|1ji|o
+св. Иван Рилски|h||||||1hg|1go|o
+Chalet (nom non renseigné)|ch||||||1c5|1gm|mo

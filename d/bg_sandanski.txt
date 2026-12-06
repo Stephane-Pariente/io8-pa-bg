@@ -1,0 +1,17 @@
+@bg_sandanski|41.4|23.1|bg|Сандански
+City|h|3|60|бул. Европа 37|2800||12z|16w|o
+Hotel Balevurov|h|2||Mara Buneva Str 14|||1a7|1e0|o
+Medite Spa Hotel|h||||||1aa|1i2|o
+Park Hotel Sandanski|h|||Христо Смирненски 13|2800||19q|1eh|o
+Spa Hotel Sveti Nikola|h|4||Македония 1|2800||18x|1dj|o
+Sun City|h||||||1cg|1fx|o
+Алекс|h|3|||||1d1|1ew|o
+Апартамент за гости "Вихрен"|mh|||Вихрен 20|||1b7|1dv|o
+Къща за гости Ана Вал|mh||||||t2|1es|o
+Мотел Елеганс|mo||||||15p|1d3|o
+Панорама|h|3|||||1ba|1fx|o
+Пирин|h|5|||||1ep|1gg|o
+Св. Иван|h||||||1dg|1ig|o
+Хотел Сандански|h|4|||||1ap|1er|o
+Хотел Тайм аут|h||||||1ab|1g8|o
+Hôtel (nom non renseigné)|h||||||15k|1as|mo

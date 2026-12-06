@@ -1,0 +1,18 @@
+@bg_rilskimanastir|41.9|23.1|bg|Рилски манастир
+Rila Guesthouse|mh||||||13s|1pa|o
+Rila Monastery Rooms|ah||||||1ss|1uv|o
+Rilets Resort & SPA|h||||2643||1ts|1wa|o
+Бунгала|mh||||||1up|1yl|o
+Бунгала Хлебна|mh||||||1ur|1yz|o
+Вила "Бодрост"|h||||||14a|1s1|o
+Картала|h||||||13s|20f|o
+При мечо|h||||||1pe|1cs|o
+Стаи за гости "Кирилова поляна"|mh||||||1yp|2at|o
+Царев връх|h||||||1t8|1va|o
+Яфора|mh||||||1ys|2d3|o
+хотел Горски кът|h|||107|2643||1o4|1ir|o
+Chalet (nom non renseigné)|ch||||||14e|1rr|mo
+Chalet (nom non renseigné)|ch||||||14i|1s9|mo
+Chalet (nom non renseigné)|ch||||||141|1s1|mo
+Chalet (nom non renseigné)|ch||||||14f|1qr|mo
+Chalet (nom non renseigné)|ch||||||14d|1q4|mo

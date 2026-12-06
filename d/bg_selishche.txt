@@ -1,0 +1,8 @@
+@bg_selishche|42.7|24.9|bg|Селище
+Karashka|mh||3|Караците|5462||17n|15g|o
+Балкан|mh||||||131|1g5|o
+Къщи за гости Романтика с. Кръвеник|mh||||||148|ub|o
+Пролет|mh||||||12y|1fp|o
+Росица|h||||||v9|1n1|o
+Hôtel (nom non renseigné)|h||||||17q|sl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||148|ua|mo

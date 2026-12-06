@@ -1,0 +1,14 @@
+@bg_voinezha|42.6|25.5|bg|Войнежа
+Villa Kalin|mh||||5055||2tq|xr|o
+Арония|mh||||5045||25w|1d2|o
+Газстрой|h||||||23w|11a|o
+Залеза и Зората|mh||||||25q|1b2|o
+Почивна база "Паисий"|h||||||192|2b7|o
+Релакс-кооп|h||||||24g|11j|o
+Chalet (nom non renseigné)|ch||||||1ai|2bh|mo
+Hôtel (nom non renseigné)|h||||||24r|12e|mo
+Hôtel (nom non renseigné)|h||||||256|12z|mo
+Hôtel (nom non renseigné)|h||||||25h|124|mo
+Hôtel (nom non renseigné)|h||||||25l|131|mo
+Maison d'hôtes (nom non renseigné)|mh||||5045||25p|1av|mo
+Maison d'hôtes (nom non renseigné)|mh||||5045||25w|1d2|mo

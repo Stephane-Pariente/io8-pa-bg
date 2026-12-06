@@ -1,0 +1,8 @@
+@bg_mominprokhod|42.2|23.7|bg|Момин проход
+Dormitory "Iavoritsa"|ah|||Gorna Vasilitsa 8002 39,|2035||10x|1br|o
+Hotel Diani|h||||||tu|172|o
+Hotel Vitalis|h||||||1a0|wp|o
+мотел "Ихтиман"|mo||||||1sd|163|o
+хотел Невен|h|||улица Луна|||108|1b1|o
+Chalet (nom non renseigné)|ch||||||20r|27i|mo
+Hôtel (nom non renseigné)|h||||||108|1b1|mo

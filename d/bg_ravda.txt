@@ -1,0 +1,49 @@
+@bg_ravda|42.5|27.5|bg|Равда
+Address|h|||Несебър 57A|8238||165|1gd|o
+Adele House|h||||||13c|1c5|o
+Adeti Residence|h|||Несебър 68|||161|1gl|o
+Astra|h||||||13c|1cg|o
+Aura Family Hotel|h||||||15c|1g4|o
+Aurielia Bay|h||||||15x|1gs|o
+Crystal|h||||||13d|1cv|o
+Dream Holiday|h||||||12s|1c7|o
+Elvira|h||||||139|1dp|o
+Hotel Peter 3***|h|||Морски звуци 80|||12l|1dk|o
+Ivian|h|2|||||14y|1es|o
+Kомплекс Рич 3|h|||Крайбрежна 47|8221||12m|1cz|o
+Makao|h||||||133|1cp|o
+Melia|h||||||131|1cg|o
+Melia-8|mh|||Рибарска 4|||135|1cp|o
+Mint Family Hotel|h|||Несебър 68|||15z|1gh|o
+Oasis|h||||||133|1dy|o
+Perun House|h||||||13c|1c1|o
+Radina|h||||||13m|1bx|o
+Ravda Holiday Village|h||||||12k|1au|o
+Riviera|h||||||15y|1ga|o
+Sirena Apartments|h||||||12z|19f|o
+Sunrise Club|h||||||163|1eh|o
+Trend|h|||Несебър 30|||15z|1gm|o
+Альбатрос|h||||||148|1d3|o
+Апартхотел Рич 2|h||||||141|1el|o
+Бижу|h|3||Морски звуци 52|||13m|1eh|o
+Емералд|h||||||12w|1b8|o
+Какао|h|||Камчия 5|||152|1dp|o
+Кораб Ренеса|h||||||14s|1em|o
+Краси|mo||||||12u|1d1|o
+Лагуна Бийч|h|||Бриз 36|||12j|1db|o
+Оазис|h||||||15d|1fz|o
+Отель Ривьера Форт|h||||||14p|1f9|o
+Розалия|h||||||13g|1dq|o
+Рускови|h||||||13r|1cm|o
+Свети Георги|h||||||12v|1d2|o
+Смайл|h||||||12s|1cm|o
+Студиа за гости Йори|mh||||||14z|1dq|o
+Хотел Десислава|h||||||15u|1g9|o
+Хотел Копакабана бийч|mo||||||161|1gp|o
+Хотел Ривиера|h||||||15y|1gb|o
+бласт|h||||||14c|1dn|o
+Appartement touristique (nom non renseigné)|ap||||||15i|1eb|mo
+Elit Ravda Apartments|ap|||Лазур 24|8238||15d|1fm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15g|1fj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15l|1g3|mo
+Villa Bella|ap|||Бриз|||12v|1di|mo

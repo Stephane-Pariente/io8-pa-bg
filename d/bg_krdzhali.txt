@@ -1,0 +1,25 @@
+@bg_krdzhali|41.4|25.2|bg|Кърджали
+Резиденцията|h||34|Резиденцията 1|6600||20m|1ca|o
+Aqua Fantasy|h||||||1oh|1ax|o
+Arpezos|h|||Промишлена зона запад|6600||1ts|1aj|o
+Behi|h|3|||6600||1um|1bv|o
+Garden Hotel|h|||Пирин 3|6600||1tv|1b5|o
+Kardzhali|h|||бул. Беломорски|6600||1sp|1dk|o
+Meatsa|h|||бул. Христо Ботев 96|6600||1tf|17c|o
+Perperikon|h||||6600||1tx|1b1|o
+Rezidentsia|h||||6600||20m|1c8|o
+Villas "Perpereshka River" Вили "Перперешка река"|mh||||||2le|1p4|o
+Анелия|mh|2|||||1xk|1cf|o
+България|h||||||1ub|1b6|o
+Главатарски хан|h||||||1wp|v4|o
+Ида|h|1|||||1lf|1cn|o
+Конака|h||||||118|1m5|o
+Маказа|h||||||19y|1g6|o
+Оренда|h||||||1wb|ur|o
+Романтика|mh||||||1vl|yg|o
+Сезони|h||||||1wh|uw|o
+Appartement touristique (nom non renseigné)|ap||||||1w4|1cd|mo
+Appartement touristique (nom non renseigné)|ap|||Марица|||1vq|1a8|mo
+Chalet (nom non renseigné)|ch||||||1uz|1sl|mo
+Hôtel (nom non renseigné)|h||||||12f|1nh|mo
+Maison d'hôtes (nom non renseigné)|mh|||Захари Зограв|||1sn|15k|mo

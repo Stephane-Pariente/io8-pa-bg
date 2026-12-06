@@ -1,0 +1,3 @@
+@bg_bosnek|42.3|23.0|bg|Боснек
+The Bird House Villa|mh|||Христо Ботев 36|2345||1ic|1eo|o
+Rancho EVA|ap||||||1bb|24h|mo

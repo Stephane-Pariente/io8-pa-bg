@@ -1,0 +1,20 @@
+@bg_razlog|41.7|23.2|bg|Разлог
+3 Планини|h||||||1d0|1qi|o
+Aspen Resort Golf, Ski & Spa|h||||||17v|1n3|o
+Cornelia Deluxe Residence|h||||||17h|1o4|o
+Green Wood Hotel & Spa|h|4|||||17w|1oj|o
+Katarino Spa Hotel|h|4|||2760||1g3|1qr|o
+Redenka Golf & Ski Club|h||||||1cf|1q6|o
+Terra Complex|h|4||Кулиното 5|2760||17m|1nb|o
+The Balkan Jewel|h|4|||2760||179|1oj|o
+Валевицата|mh|||Изворите 69|2760||1ex|1z7|o
+Кулата - Предел|mh||||||1ec|153|o
+Моравско село|h||||||1d7|19t|o
+Мурите Клуб Хотел|h|4|||||18n|1np|o
+Почивен комплекс "Буките" - Предела|h||||2760||1gf|150|o
+Хижа Предел|h||||||1ir|wh|o
+Хотелски Комплекс Предел|h|||Местност Предел|||1g5|10c|o
+Студио Пирин|ap||1|Пирин 1 2Б|2760||16e|1lv|mo
+Hôtel (nom non renseigné)|h||||||1ek|208|mo
+Hôtel (nom non renseigné)|h||||2760||1g2|1qo|mo
+Hôtel (nom non renseigné)|h||||||16i|1pt|mo

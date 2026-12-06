@@ -1,0 +1,140 @@
+@bg_bansko|41.6|23.3|bg|Банско
+Amira|h|||Страгите 10|2770||1qs|1c4|o
+Avalon|h|||Ел jепе 4|2770||1si|1fu|o
+Bariakov|h||||||1rb|1ee|o
+Casa Karina|h|||Кралев Двор 5|2770||1qg|1dr|o
+Chalet Asevi|mh|||Георги Ковачев 7|||1sp|1fj|o
+Coworking-Coliving Bansko|mh|4|||||1vb|1fi|o
+Dedo Pene|h||||||1td|1g3|o
+Eagle Lodge|h|||Найден Геров 42|2770||1qy|1gc|o
+Eagles Nest|h||||||1rh|1ex|o
+Elena Lodge|h||||||1tf|1gv|o
+Elitsa|h||||||1tf|1fh|o
+Evelina Palace|h|||Иконом Чучулайн|2770||1u5|1ez|o
+Famil Hotel|h||||||1tg|1eg|o
+Family Hotel|h||||||1uk|1g2|o
+Four Leaf Clover|h|||Явор 18|2770||1up|1db|o
+Friends|h||||||1rj|1ek|o
+Grand Hotel|h|5|||||1vo|1g7|o
+Green Life Bansko|h|||Кошерината 5|2770||1ot|1di|o
+Haleva house|mh|||Бр.Велеганови 9|2770||1s2|1ez|o
+Hotel Aneli|h|3||Рила 10|2770||1uz|1el|o
+Hotel Rahov|h||||||1t0|1ds|o
+Kap House|h|||Пирин 77|2770||1rz|1ec|o
+Kempinski Hotel Grand Arena|h|||Пирин 96|2770||1qv|1dg|o
+Korina Sky|h||||||1sc|1ev|o
+Lazur|h|||Глазне 14|2770||1sc|1e3|o
+Le Retro|ah||||||1t1|1gf|o
+MPM Hotel Guinness|h||||||1s6|1cx|o
+MPM Sport Hotel|h|||Пирин 100|2770||1qh|1da|o
+Mama Ket|mh||||||1ul|1fz|o
+Maria Antoaneta|h|||Страгите 8|2770||1qx|1c3|o
+Michel|h||||||1sn|1ho|o
+Mura|h||||||1tq|1f2|o
+Olimp|h|||Цар Симеон|2770||1vo|1f0|o
+OrbiLux|h|||Тодорини очи 7|2770||1qi|1fp|o
+Ores Boutique Hotel|h||||||1qg|1dk|o
+Panorama Bansko|h|||sv. Ivan Rilski, Gurovitsa 5 Str.|2770||1pu|1g9|o
+Pirina Club Hotel|h|||Кр. Асенов 13|2770||1te|1du|o
+Regnum Bansko Ski Hotel & SPA|h||||2770||1qh|1bv|o
+Riverside|h|4|||||1un|1fk|o
+Secret hotel|h||||||1ky|19p|o
+Seven Pools|h||||||1q8|1ew|o
+Templier|h|||Стражите 8|2770||1qr|1e6|o
+Tofana|h||||||1mh|19y|o
+Trinity|h||||||1sv|1fr|o
+Uniqato Boutique Hotel|h|||Пирин 119|2770||1qr|1dm|o
+Valentina|h|||Капитан Петко Войвода 3|2770||1st|1dc|o
+Velinov Boutique Hotel|h||||||1sv|1gc|o
+Vihren Palace|h|4||Пере Тошев 2|2770||1rr|1dg|o
+White Lavina|h|||Полежан 9|2770||1qd|1e1|o
+Айсберг|h||||||1t8|1dk|o
+Апартаментен Хотел "Аспен"|h|||Кралев Двор 3|2770||1qn|1dz|o
+Апартхотел Лъки Банско спа & релакс|h|5||Кир Благо Тодев 4|2770||1vg|1ff|o
+Астера|h||||||1qy|1e5|o
+Бисер|h||||||1sb|1fl|o
+Велян|h|||Христо Силянов 1|2770||1s2|1ig|o
+Вила Вера|h||||||1u8|1i1|o
+Гардения|h||||||1tf|1ha|o
+Глазне|h||||||1th|1el|o
+Грами|h|||Васил Друмев 6|2770||1rc|1ep|o
+Думанов|h|3||Найден Геров 15|2770||1r6|1em|o
+Дурчова къща|mh|||Петко Р.Славейков 5|2770||1sw|1ex|o
+Елегант лукс|h|||Полежан 3|2770||1qs|1em|o
+Зара|h||||||1th|1d4|o
+Зиген|mh||||||1ry|1gv|o
+Калис|h||||||1w3|1fp|o
+Каса Гранде|h|||Тодорин Връх 1|2770||1vh|1g4|o
+Къща за Гости Виен|mh|3||Еделвайс 5|||1sj|1ef|o
+Къща за гости Кулина|mh|||П.К.Яворов 9|||1sc|1f1|o
+Лион|h||||||1qn|1ex|o
+Марандина къща|mh|||Петко Р.Славейков 6|2770||1sz|1eu|o
+Неви|h|||Хан Аспарух 10|2770||1tu|1ea|o
+Орфей|h||||||1u0|1hx|o
+Перун|h||||||1qp|1ep|o
+Перун Лодж|h||||||1qw|1f5|o
+Пирин|h||||||1tl|1h5|o
+Пирин Палас|h|||Пирин 92E|2770||1rf|1dr|o
+Планински Романс|h|||Захари Стоянов 54|2770||1r3|1g8|o
+Плевнята|mh|||Минчо Тодев 4|2770||1sa|1f4|o
+Премиер|h|||Караманица 11|2770||1pt|1ec|o
+При Ани|mh||||||1uj|1g3|o
+Санто|h||||||1rr|1ed|o
+Санто Банско|h||||||1rr|1ed|o
+Св. Иван Рилски СПА Ризорт|h|4||Шинова ела 18|2770||1q4|1gd|o
+Севда|h|||Скопие 18|||1rp|1gw|o
+Семеен хотел "Джангал"|mh|||Гоце Делчев 24|2770||1sp|1en|o
+Стражите|h||||||1s1|1e2|o
+Тане|h|||Найден Геров|2770||1r7|1f9|o
+Тренчова къща|mh|||Стефан Караджа 28|||1ui|1ee|o
+Хаджипопова къща|h|||Цар Борис III 3|2770||1uk|1h8|o
+Хаджипоповата къща|h||||||1uk|1h8|o
+Халева къща|mh|||Бр.Велеганови 9|2770||1s2|1ez|o
+Хотел "Бел Тауър 2"|h||||||1u2|1i0|o
+Хотел "Маунтийн Парадайз 3"|h||||||1su|1cu|o
+Хотел "Момини двори|h||||||1tz|1g8|o
+Хотел "Родина"|h||||||1ts|1g2|o
+Хотел "Сънрайз Парк енд СПА"|h||||||1sn|1cv|o
+Хотел "Юлен"|h|2||Юлен 13|2770||1sm|1h0|o
+Хотел Банско|h||||||1u8|1fc|o
+Хотел Банско Спа|h||||||1ui|1di|o
+Хотел Дончев|h|||Александър Батенберг 8|2770||1s5|1i1|o
+Хотел Орфей|h||||||1u0|1hw|o
+Хотел клуб Мартин|h|||Неофит Рилски 28|2770||1sz|1gz|o
+Чалина Къща|mh|2|||||1rt|1f0|o
+Чичин|h||||||1sm|1hq|o
+Шато "Вапцаров"|h|||Солун 23|2770||1rc|1go|o
+хотел Рахов|h|||Стефан Караджа 82|2770||1t1|1dt|o
+хотел Ротманс|h|||Охрид 14|2770||1tz|1hi|o
+Хотел Саша|ap||20|Муратово езеро|2770||1sz|1dl|mo
+Adeona Rezidence|ap|||Хан Аспарух 19|2770||1tu|1ds|mo
+Alex|ap|||Стефан Караджа 79|2770||1sw|1du|mo
+Antilia|ap||||||1rf|1f1|mo
+Belvedere|ap|||Цървено бърдо 1|2770||1sb|1ck|mo
+Chalet (nom non renseigné)|ch||||||1b9|18v|mo
+Highland Lodge|ap|||Цървено бърдо 3|2770||1sc|1cc|mo
+Hôtel (nom non renseigné)|h||||||1sb|1ck|mo
+Hôtel (nom non renseigné)|h|||Глазне|2770||1um|1fl|mo
+Hôtel (nom non renseigné)|h||||||1ss|1i9|mo
+Hôtel (nom non renseigné)|h|||Неофит Рилски 7|2770||1t4|1g6|mo
+Hôtel (nom non renseigné)|h||||||1rf|1f2|mo
+Hôtel (nom non renseigné)|h||||||1r7|1eh|mo
+Hôtel (nom non renseigné)|h||||||1ky|1be|mo
+Hôtel (nom non renseigné)|h||||||1s6|1g8|mo
+Hôtel (nom non renseigné)|h||||||1s7|1fi|mo
+Hôtel (nom non renseigné)|h||||||1tq|1ff|mo
+Hôtel (nom non renseigné)|h||||||1tf|1gu|mo
+Hôtel (nom non renseigné)|h||||||1sj|1h4|mo
+Jane @ Ricks Place|ap||||||1r5|1gh|mo
+Kasa Mila|ap|||Бъндерица 66|2770||1tr|1dl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1up|1e5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1uz|1dl|mo
+Maison d'hôtes (nom non renseigné)|mh|||Цар Симеон 3|||1vk|1f0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1s0|1gw|mo
+Northen Star|ap|||Иконом Чучулайн|2770||1su|1dy|mo
+St. Davids|ap|||Карагаче 2|2770||1s0|1ce|mo
+Top Lodge|ap||||||1sr|1dh|mo
+Брилянс|ap|||Иконом Чучулайн 68|2770||1sq|1du|mo
+Вила Вела|ap|||Иконом Чучулайн|2770||1ss|1dw|mo
+Орлица|ap|||Стефан Караджа 82|2770||1sv|1do|mo
+Синаница|ap|||Плиска 10|2770||1vn|1ed|mo

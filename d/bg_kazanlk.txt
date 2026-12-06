@@ -1,0 +1,27 @@
+@bg_kazanlk|42.4|25.2|bg|Казанлък
+Arsenal|h||||||1rw|1h1|o
+Comfort|mh|||6-ти септември|||1og|1g0|o
+Edelweiss Hotel|h|3|||||2jl|1ky|o
+Hotel Palas|h|||акад. Петко Стайнов 9|6100||1om|1h1|o
+Kings' Valley Medical & Spa Hotel|h|5||Извор 22|||1eg|1rg|o
+Sherolavta|h||||||1q7|1j3|o
+Веста|h|||Чавдар Войвода 3|6100||1q6|1hz|o
+Вила Мегалита|mh||||||1ed|1bq|o
+Златна котва|h||||||1od|yl|o
+Зорница|h||||||1qq|1k1|o
+Крънското ханче|h||||||1ya|1dq|o
+Лазур|h||||6100||1op|y3|o
+Резиденция "Капрони"|h||||||24c|1mo|o
+Роза|h||||||1lx|wn|o
+Синята река|h||||||15d|195|o
+Терез|h|2|||||1qf|1iv|o
+Хотел "Пъстървата"|h||||||24b|1n0|o
+Хотел "Свети Георги"|h||||||21n|1mq|o
+Хотел "Шампион" - Bar & Dinner|h|||Дерелика 178|||1sz|1hw|o
+Хотел Казанлък|h|4||Площад Севтополоис 1|6100||1ow|1hw|o
+Hôtel (nom non renseigné)|h|2|||||2f6|104|mo
+Hôtel (nom non renseigné)|h||||||246|1mx|mo
+Hôtel (nom non renseigné)|h||||||2d1|1e7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ml|x4|mo
+Артемида|ch|3|||||1on|ya|mo
+Поглед|ch||||||26h|25n|mo

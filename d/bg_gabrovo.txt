@@ -1,0 +1,33 @@
+@bg_gabrovo|42.6|25.1|bg|Габрово
+Sularskata Kushta|mh||3||||2mm|1mc|o
+Gabrovo Hills|h|||Изток 35|||22j|1r4|o
+Solaris ApartHotel|h|||Brynska 42|||252|1of|o
+Анди 2004|mh||||||2fh|20k|o
+Балкан|h|||Emanuil Manolov street 14|||24b|1oe|o
+Гурме Хаус|mh||||||23j|1pc|o
+Капитолий Филион|h||||||22j|1r5|o
+Кокиче|mo||||||1yy|1vh|o
+Къща за гости Яна|mh|||Стефана Богданова Генчева|||23t|1r6|o
+Маракеш|mh|||Емануил Манолов 9|5306||244|1nz|o
+Милкана|mh|||Стефана Богданова Генчева 58Г|5300||23x|1ri|o
+Панорама|h||||||217|1sf|o
+Семеен Хотел ГАБРОВО|h|||бул. Хемус 4|||1xm|1ty|o
+Соколови къщи Габрово|h|||Николай Палаузов 3|5300||23v|1pg|o
+Странноприемница 1968|h|||Опълченска 15|||23r|1p8|o
+Х-л Орловец|h|||Орловска 108|5308||25i|1pb|o
+Хотел МАК Габрово|h|||3-ти март 9|5300||1y8|1p7|o
+Хотел Янтра|h|||Христо Смирненски 3|5302||27a|1ok|o
+Шипка|h||||||175|1ol|o
+хотел "НЕЗАБРАВКА"|h||||||2b9|1be|o
+хотел "Странноприемница"|h||||||1ls|1x3|o
+Hôtel (nom non renseigné)|h||||||1ls|1wr|mo
+Hôtel (nom non renseigné)|h||||||23s|1m0|mo
+Hôtel (nom non renseigné)|h||||||1ov|1uu|mo
+Hôtel (nom non renseigné)|h||||||1n1|1vy|mo
+Hôtel (nom non renseigné)|h|||Еделвайс 4|||1x5|1o8|mo
+Hôtel (nom non renseigné)|h||||||28w|18a|mo
+Hôtel (nom non renseigné)|h||||||1rp|1kx|mo
+Hôtel (nom non renseigné)|h||||||17n|1q3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2fh|20n|mo
+Кольовата Къща|ap|||Опълченска 23|5300||23o|1p8|mo
+Халачевата къща|ch||||||1ki|1ha|mo

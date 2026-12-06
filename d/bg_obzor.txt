@@ -1,0 +1,44 @@
+@bg_obzor|42.7|27.7|bg|Обзор
+Sol Luna Bay Resort|h|4|470|Sol Luna Street|9101||12u|1ec|o
+Club Hotel Miramar|h|4|465||||10b|1ed|o
+Agro|h|4|||||yt|1di|o
+Alua Helios Bay|h|4||Черноморска 50|8250||z6|1em|o
+AluaSun Helios Beach|h|3||Черноморска 40|8250||y0|1ez|o
+Amigos|h||||||yr|1dd|o
+Aurora|h||||||vt|1fm|o
+Cliff|h||||||tf|1fv|o
+Denica|h||||||wl|1eb|o
+Favorite|h|||Витоша 1|8250||wg|1dh|o
+Galina Guest House|mh|||Нептун 1|||yu|1ee|o
+Guest House Coral|h||||||wd|1f8|o
+La Boheme|h||||||wm|1fc|o
+Marina Sands Apartmens|h||||||ry|1gr|o
+Obzor Beach Resort|h|4|||||117|1ef|o
+Obzor City Hotel|h|3||Иван Вазов 26|||wp|1eq|o
+Panorama|h||||||xu|1en|o
+Sunrise All Suites Resort|h||||||12i|1d7|o
+Sunrise Blue Magic Resort|h||||||124|1dy|o
+Бyнара|h||||||y1|1dz|o
+Барба|h|2|||||xo|1ei|o
+Бисер|h|2|||||wd|1fa|o
+Галерия|mh||||||vc|1dk|o
+Гинка Димитрова|h|||Иван Райков 1|8250||xf|1ej|o
+Даф|h|||Иван Райков 3|8250||xf|1ek|o
+Дуков|h|2||Рибарска 6|||yh|1eg|o
+Елите|h||||||u7|1fa|o
+Казабланка|h|4|||||z4|1du|o
+Къща за гости Емона|h||||||yk|1cz|o
+Къща за гости „Дари“|mh||||8250||vd|1es|o
+Марина|h||||||yc|1cz|o
+Парайзо Бийч|h|3|||||wu|1fb|o
+Саня|h|4|||||yv|1do|o
+Туди|h|||Тодор Илчев 1|8250||wv|1e9|o
+Чавдар|h||||||u7|1fh|o
+Appartement touristique (nom non renseigné)|ap||||||146|1ej|mo
+Appartement touristique (nom non renseigné)|ap||||||13r|1ei|mo
+Appartement touristique (nom non renseigné)|ap||||||vj|1fj|mo
+Hôtel (nom non renseigné)|h||||||s9|1gk|mo
+Hôtel (nom non renseigné)|h||||||sr|1fz|mo
+Hôtel (nom non renseigné)|h||||||109|1e9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ys|1ef|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13x|1eg|mo

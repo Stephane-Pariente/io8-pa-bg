@@ -1,0 +1,22 @@
+@bg_lozenets|42.0|27.6|bg|Лозенец
+Hotel Albatross|h||||||1lx|1n6|o
+Hotel Alpina|h||||||1lx|1ly|o
+Mojito Club Aparments|mh|||Чайка 102|||1nc|1jy|o
+Tenev|mh||||||1lp|1ma|o
+Vila Bellis|mh||||||1f3|1dt|o
+Ариана|h|||Георги Кондолов 13|||1lt|1lh|o
+Вила Росава|h|||Синя лагуна 5|8277||1nd|1j3|o
+Емберли|h||||||1mi|1js|o
+Лозенец Вип Хоумс|h|||Синя лагуна|||1nm|1is|o
+Морско конче|h||||||1oz|1fn|o
+Оазис|h||||||1jl|1os|o
+Тегел|h||||||1mn|1jy|o
+Феникс|h||||||1m8|1k6|o
+Хотел Рай|h||||||1mr|1ki|o
+Частни квартири - Мариана Янкова|h|||Георги Кондолов 3|8277||1lm|1lw|o
+вила Дени|h||||||1ez|1dk|o
+Chalet (nom non renseigné)|ch||||||1nu|1g7|mo
+Hôtel (nom non renseigné)|h||||||1m6|1jg|mo
+Hôtel (nom non renseigné)|h||||||1mr|1kl|mo
+Ваканционно селище Лозенец|ch||||||1n0|1jx|mo
+Вилно селище "Бора"|ch||||||1mf|1i0|mo

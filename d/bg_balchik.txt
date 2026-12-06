@@ -1,0 +1,54 @@
+@bg_balchik|43.2|27.9|bg|Балчик
+Lighthouse Hotel|h||180|E87|||1m6|2dr|o
+Boutique Hotel|h||18||||1mf|2fi|o
+Victoria Family Hotel|h||14|Приморска 1Б|9600||1lb|20h|o
+Akroza|h||||||1lr|20y|o
+Aparthotel The Gulf Park|h||||||1kz|2ov|o
+Diana|h||||||1f9|1ig|o
+Diony Suites Temelkov Han|h|||Черно море 34|9600||1m2|21t|o
+Helios|h||||||1kj|23e|o
+Magnolia|h||||||1l3|21t|o
+Maria palace|h||||||1l5|201|o
+Sintria Maisonettes|mh||||||1lt|1us|o
+Sunrise|h||||||1ff|1hj|o
+White House|h||||||1l5|207|o
+saint george hotel 1|h||||||1le|2p1|o
+saint george hotel 2|h||||||1lk|2pb|o
+Айсберг|h||||||1l0|1x6|o
+Анелия|mh||||||1ks|2o5|o
+Апарт-хотел „Роял Бей“|h||||||1km|2nr|o
+Апарткомплекс Гларус|h||||||1l8|2o8|o
+Апарткомплекс „Морски рай“|h||||||1l6|2nj|o
+Ахилея|h||||||1l6|1x6|o
+Белият Камъчен Замък|h||||||1ls|1x5|o
+Бисер|h||||||1l8|1xg|o
+Вила Кати|h|||Бяло море 1А|||1mg|22h|o
+Вила „Романа“|h||||||1km|2ob|o
+Делфин|h||||||1l8|2op|o
+Деница|h||||||1l3|2p6|o
+Ели|mh||||||1m7|1x8|o
+Елит палата|h||||||1ll|1wj|o
+Комитата|mh||||||1mh|1ul|o
+Лагуна|h||||||1kz|2o1|o
+Марина Сити|h||||||1l4|20i|o
+Морски Бриз **|h||||||1m6|1x1|o
+Наслада|h||||||1m1|1x8|o
+Париж|h||||||1m5|1v9|o
+Почивна станция "Търговище"|h||||||1lc|1x1|o
+Рай|h||||||1ky|2p3|o
+Реджина Мария Спа|h|4|||||1k8|1vz|o
+Стаи за гости „Йорданови“|mh|||Shipka Street 3|9600||1ni|218|o
+Хотел "Деница"|h||||||1l1|2p7|o
+Хотел Антик|h||||||1l4|210|o
+Хотел Лотос|h||||||1l5|20w|o
+Хотел Мистрал|h|||Приморска 8Б|||1l3|20m|o
+Хотел „Балчик“|h||||||1lo|20r|o
+Шатра|h||||||1kz|2p9|o
+вила Катя|mh||||||1m0|1ui|o
+хотел "Слънчева перла"|h||||||1l2|2ob|o
+хотел Диамант|h|3|||9600||1ld|1xb|o
+хотел „Роял бей гардън“|h||||||1kp|2o2|o
+Chalet (nom non renseigné)|ch||||||1e0|1iq|mo
+Hôtel (nom non renseigné)|h||||||1kf|23j|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1l9|21w|mo
+Maison d'hôtes (nom non renseigné)|mh|||6-та 2|9600||1jm|1s5|mo

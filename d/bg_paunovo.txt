@@ -1,0 +1,4 @@
+@bg_paunovo|42.4|23.5|bg|Пауново
+Horizon Guesthouse|mh||||2060||wj|1oq|o
+Къщи за гости КРУШОВИЦА|h||||2112||18l|10q|o
+Hôtel (nom non renseigné)|h|3|||||169|1ea|mo

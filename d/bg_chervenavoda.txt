@@ -1,0 +1,4 @@
+@bg_chervenavoda|43.6|25.9|bg|Червена вода
+Елите|h||7||||1li|1k3|o
+Габи|h||||||1dv|w5|o
+Hôtel (nom non renseigné)|h||||||1uj|1ej|mo

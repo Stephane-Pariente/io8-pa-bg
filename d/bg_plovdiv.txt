@@ -1,0 +1,127 @@
+@bg_plovdiv|41.9|24.5|bg|Пловдив
+DoubleTree by Hilton Plovdiv Center|h|4|162|пл. Света Петка 1|4000||1w6|1yx|o
+Хотел Корени|h||6||4000||1wr|1yn|o
+Family Hotel At Renaissance Square|h|3|5|Митрополит Панарет 1|4000||1wj|1ym|o
+Puldin House|mh||4|Преслав 28|4000||1we|1vl|o
+4 Rooms|mh|||Константин Стоилов 2|4004||1wx|1x1|o
+7 Хилз|h|||Житен пазар / Шахбазян 6|||1xm|1yn|o
+8 1/2 Art|mh|||ген. Гурко 15|4000||1vs|1xg|o
+9-ти километър|mo||||||1yp|117|o
+A&M Хотел|h||||||1t6|1ur|o
+Alchemist Residence von Goldenburg|h||||||18d|1tx|o
+Alliance|h||||||1u1|1ul|o
+Alliance|mo||||||1mg|1m6|o
+Allur|h||||||1uv|1xw|o
+Antique Plovdiv|h||||||1tn|1v3|o
+Art Hotel Dali|h|||Отец Паисий 11|4000||1wg|1xa|o
+Aurora Hotel|h||||||1xs|1wg|o
+Belle Ville|h|||Петко Р. Славейков 24|||1x0|1yl|o
+Berkut|h||||||17k|1zv|o
+Best Guest House|mh|||Поп Манол 3А|||20o|1vl|o
+Best Rest Guest Rooms Plovdiv|h||||4000||1tm|1vz|o
+Boris Palace|h||||||1x6|1y0|o
+Bright house|h|3|||||1xd|1x6|o
+Business Hotel Plovdiv|h||||||1tb|1yq|o
+Cabana|h||||||1yx|11i|o
+Capital City Center Apart Residence|h|||Hristo Botev blvd 49|4000||1ti|1wl|o
+Chelsea B&B|ah||||||1vq|1yi|o
+Clepsydra|h||||||1wo|1w2|o
+Complex Racic|h||||||28b|246|o
+East Gate guest rooms|mh||||||1x7|1z7|o
+Ego Hotel|h|||Елиезер Калев 2|4000||1xi|1v1|o
+Emporium Plovdiv|h||||||1v8|1zn|o
+Este Park|h||||||1v1|1ob|o
+Famous House|h||||||1xf|1vt|o
+Fenix Club|ah|2|||||1qe|1td|o
+Frigopan|h||||||293|1iv|o
+Ginger House|ah|||Преслав 47|||1wn|1uz|o
+Globus|h|||6-ти септември 38|||1wc|1pz|o
+Guesthouse 12b|h||||||1vr|1xf|o
+Hakuna Matata|ah|||Свети Свети Кирил и Методий 2|4000||1wy|1vv|o
+Hello Plovdiv|h||||||1zf|1x1|o
+Hiker's Hostel|ah|||Съборна 53|4000||1x8|1y2|o
+Holyday Inn|h||||||20w|1vg|o
+Hostel Center Plovdiv|h|||Княз Александър I Батенберг|||1w5|1x9|o
+Hostel Raisky Kat|ah||||||1wn|1yl|o
+Hotel Bordo|h|||Севастопол 49|4000||1w6|1qy|o
+Hotel Monet|h|||бул. Княгиня Мария Луиза 64|4000||1wl|21o|o
+Hotel Ostrova|h||||||1uy|1jf|o
+Hotel Royal|h|||Иван Вазов 55|4000||1tt|1vp|o
+Jagerhof|h|||бул. Освобождение 33|||1v0|28c|o
+Landmark Creek|h|4||Св. Валентин 1|||1tt|1id|o
+Luxury Studio Plovdiv|mh|||Сливница 5|||1z7|1vk|o
+Noviz|h|4|||||1wj|1v0|o
+Old Plovdiv Guest House|ah||||||1xe|1y2|o
+Old Plovdiv House|h|||Георги Бенковски 15|||1x0|1wy|o
+Philippopolis|ah||||||1wl|1yq|o
+Pijama Hostel|ah||||||1x0|1x6|o
+Pijama House|ah|||Yoakim Gruev 34|||1xp|1wu|o
+Plaza Hotel|h|3||бул. България 125A|4003||1ym|1n8|o
+Plovdiv City Center|h||||||1wh|1wy|o
+Plovdiv City Hotel|h|3|||||1yj|23a|o
+Plovdiv Hills|h|||Брезовско шосе 127|||21k|1xa|o
+Plovdiv's Corner Guesthouse|mh|||Княз Церетелев 24|||1wj|1y3|o
+Pulpudeva|h||||||1wo|1yj|o
+Queen Mary Elizabeth|ah|||Густав Вайганд 7|||1vs|1vr|o
+Radisson|h||||||1vz|22f|o
+Radisson Hotel Plovdiv|h|||Лев Толстой 6|4017||1vz|22i|o
+Residence City Garden|h|||Велико Търново 19|||1us|1wm|o
+Saffron|mh||||||1xb|1x5|o
+SkerZZo|h||||||1uo|1xd|o
+Spilkov's House|ah|2|||||1qb|1to|o
+Sps|h|3|||||1vz|27f|o
+Temple House Plovdiv|ah|||Княз Александър I Батенберг 36|4000||1w4|1x7|o
+The Old Bakery Apartments|h||||||20e|1t8|o
+Trakart Residence|h||||||20g|1vq|o
+Trakiya|h|2|||||1tq|1vd|o
+Vizualiza|h||||||1wb|1ww|o
+Yes for You Boutique Guest House|h|||Райко Даскалов 57A|||1xw|1we|o
+ego|h||||||2by|18f|o
+ego hotel|h||||||2au|1hy|o
+Авион|h|3||Хан Персиян 15|||1zl|1wz|o
+Алафрангите|h||||||1x3|1yc|o
+Астория|h||||||1x5|1x7|o
+Герджика|h|||бул. Победа 1|4003||1yr|1u7|o
+Гранд хотел Пловдив|h|5|||||1z3|1w8|o
+Дияна|h||||||2kp|1qd|o
+Експо|h||||||1wv|1ut|o
+Ирис|h||||||1xe|2c1|o
+Кендрос|h|3|||||1xg|24p|o
+Комплекс Могилата|h||||||2yf|1sp|o
+Марица|h|4|||||1z9|1x1|o
+Мерита|mo||||||2e7|2cr|o
+Моник & М|h|||Мечников 2|||1uz|1ti|o
+Никол|h||||||206|1u8|o
+Норис|h|3|||||1uw|20m|o
+Одеон|h|||Отец Паисий 40|||1vp|1xp|o
+Парк и Спа хотел "Марково"|h||||||1d2|1m6|o
+ПодСлон|mh||||||1za|1uu|o
+Сага Палас|h||||||1wm|1vy|o
+Санкт Петербург|h|4|||||1zl|1te|o
+Семеен Комплекс Сънрайз|h||||||2gb|2fa|o
+Сити|mo||||||1lc|20e|o
+Стаи за гости|ah||||||1ui|1wo|o
+Стей|h|3||Патриарх Евтимий 13|4000||1w0|1xd|o
+Тримонциум|h|4||Крали Марко 2|4000||1v0|1xr|o
+Ханче "23-ти километър"|mo||||||2x3|3bh|o
+Хеброс|h||||||1xc|1xt|o
+Хотел Габи Пловдив|h|||Перущица 17A|4000||1uu|1ot|o
+Хотел Лайпциг|h|||бул. Руски 70|4000||1uo|1v1|o
+Хотел Фламинго|h|||Илия Иванов 8|4015||1rm|1fv|o
+Чаирите|h||||||1ie|21f|o
+къща за гости “Капана”|mh|||Райко Даскалов 44|4000||1xo|1wk|o
+хотел М|h||||||1uh|1xx|o
+Airbnb 2 bedrooms Apartement in City center|ap|||бул. Княгиня Мария Луиза 53|||1wk|20m|mo
+Appartement touristique (nom non renseigné)|ap|||Силистра 19|4002||1tc|1pa|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1x6|1x5|mo
+Hôtel (nom non renseigné)|h|3|||||1v0|1oo|mo
+Hôtel (nom non renseigné)|h||||||1t3|1m0|mo
+Hôtel (nom non renseigné)|h||||||1lc|1lu|mo
+Hôtel (nom non renseigné)|h||||||17q|1zl|mo
+Hôtel (nom non renseigné)|h||||||1wl|1w3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1y0|1v9|mo
+Motel (nom non renseigné)|mo||||||2d6|1fy|mo
+Secret guest house|ap|||Bulair 8|||1u7|1xh|mo
+Апартамент "Георги Измирлиев"|ap|||Георги Измирлиев 10|4002||1vu|1s3|mo
+Тракия Плаза|ap|||Съединение 41|4000||1sr|2a4|mo
+Център на града със собствен паркинг|ap|||Сливница 8|4003||1z6|1vm|mo

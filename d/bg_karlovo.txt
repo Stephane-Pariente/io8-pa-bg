@@ -1,0 +1,7 @@
+@bg_karlovo|42.5|24.6|bg|Karlovo
+White Guest House|mh|||Улица Цар Симеон|||13o|1kt|o
+Алмонд|h|2|||||15p|1k5|o
+Меланж|h|||ul. "P. Sabev" 370|||13r|1ks|o
+Хотел Делони|h||||||13i|1l6|o
+Централ Карлово|h||||||13p|1km|o
+Maison d'hôtes (nom non renseigné)|mh|||местност „Кантона" 38|4300||147|1fv|mo

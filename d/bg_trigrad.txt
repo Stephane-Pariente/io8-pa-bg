@@ -1,0 +1,11 @@
+@bg_trigrad|41.4|24.2|bg|Триград
+Rooms Sakalievi|mh||||||1jp|1dj|o
+Sofia|mh||||||1k2|1cn|o
+Trigrad|h||||||1ke|1dy|o
+Villa 1-4|mh||||||1mg|1e9|o
+Замъка Хорлог Триград|h||||||1m7|1ee|o
+Къща за гости Деница|mh||||||1jj|1dk|o
+Рени|mh||||||1k2|1do|o
+Семеен хотел Аркан Хан, Триград|h||||||1f3|1i2|o
+х.Триградски скали|h||||||1lg|1ex|o
+Maison d'hôtes (nom non renseigné)|mh||||||1f4|1hn|mo

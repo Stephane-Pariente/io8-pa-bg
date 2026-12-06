@@ -1,0 +1,279 @@
+@bg_sofiia|42.4|23.0|bg|София
+Hilton Sofia|h|5|245|бул. България 1|1421||266|2gs|o
+Хотел Хемус|h|3|208|бул. Черни връх 31|1421||258|2hk|o
+Метрополитън Хотел София|h||201|бул. Цариградско шосе 64|1784||1zd|2ye|o
+Hyatt Regency Sofia|h|5|183|1|1504||2aa|2lb|o
+Crowne Plaza Sofia|h|5|130|бул. Александър Малинов 111|1766||1qj|2wa|o
+Спа хотел "Царско село"|h|4|100|Околовръстен път 72|1415||1tz|2gf|o
+Eurostars Sofia City|h|4|61|Стара планина 6|||2b2|2kb|o
+Хотел Анел|h|5|57|бул. Тодор Александров 14|1303||2b6|2fa|o
+Hayashi|h||33|бул. Симеоновско шосе 4|||208|2la|o
+СитиХоум АпартХотел|h||26|Константин Попрусинов 1|||1zt|2mz|o
+Хотел Калифорния|h|3|25|Бигла бл. 30|1407||23a|2ij|o
+Geneva|h|4|24||||26c|28a|o
+Хотел L do Rado|h||18|Цветна градина 16|1138||1sq|361|o
+ACACIA Boutique Hotel|h|3|16||||24c|2gd|o
+10 Coins Hostel|ah|||Дечко Узунов 24|1220||2hg|2c9|o
+36|h||||||2an|2g4|o
+4 зона|ah||||||21y|2sx|o
+5 Винтидж|h|||Уилям Гладстон 49|||28z|2hc|o
+6aTo Hotel-Restaurant & Spa|h||||||1r6|2av|o
+Abrazo|h|4|||||2cp|2g9|o
+Adella Boutique Hotel|h||||||225|2pb|o
+Adria|h|||Княз Борис I 207|||2dg|2hc|o
+Alabin Central|h|1|||||29w|2g5|o
+Alex|mh||||||2ce|2iq|o
+Alexander|h||||||2il|21a|o
+Alexander Palace|h||||||1ro|2dn|o
+All seasons residence|h||||||1wi|221|o
+Amar|h|||Веслец 37|1202||2c6|2ib|o
+Apart Hotel|h||||||2d4|2jg|o
+Apart Hotel Graphite|h||||||233|2jd|o
+Apart Hotel Rosen|h|||Въстаник 5|||2c8|2on|o
+Apartment House Iztok|h|||Атанас Далчев 6|1113||23v|2r9|o
+Apartment house|ah||||||22e|286|o
+Aris|h||||||2dc|2ha|o
+Art 'Otel|h|4|||||28y|2h9|o
+Art Hotel 158|h||||||2bl|2gz|o
+Astoria Grand Hotel|h|4||бул. Ген. Тотлебен 8|1606||295|2dp|o
+Atlantic|h|||19-та 2|||1pu|2jv|o
+Aurora Sofia|h||||||2b9|2d3|o
+B&B Krivolak|ah|||Криволак 57|||268|2i5|o
+B1 City|h||||||1zr|2yu|o
+B1 Downtown|h||||||2aj|2g8|o
+BG Hotel|h||||||26g|2c8|o
+Be my guest|ah||||||297|2jk|o
+Best Western Expo Hotel|h|||бул. Цариградско шосе 149|1784||1ww|328|o
+Best Western Plus Lozenets|h|3||Св. Наум 23|1421||25b|2il|o
+Bla Bla|ah||||||2b8|2im|o
+Black cat|mo||||||1sq|3hw|o
+Blue Star|h||||||1z3|2gr|o
+Bon Bon|h||||||2c5|2iz|o
+Bon Bon Park Hotel & SPA Boyana|h||||||1ya|25b|o
+Boutique 1|h||||||2e5|2gk|o
+Bristol|h|||бул. Христо Ботев 69|1303||2bb|2fp|o
+Calipso Hotel|h|||Костенски водопад 58|||21s|2av|o
+Casa Ferrari B&B|mh|3|||||28v|2eu|o
+Central|h|4|||||2at|2fp|o
+Central Club|h|||бул. Княгиня Мария Луиза 18-20|||2bj|2hp|o
+Central Park|h|4|||||27e|2g2|o
+Central Plaza|h|3|||||2ak|2fg|o
+Central Point Hotel|h||||||2aw|2h5|o
+Cheap|h|||Княз Борис I 203|||2dc|2hc|o
+CityInn|h||||||21y|26g|o
+Crosspoint|ah||||||28e|2jc|o
+Crystal Palace|h|4|||||29l|2lr|o
+Darling|h||||||1r5|2en|o
+Diavolo|h|||Околовръстен път|||2af|1rv|o
+Downtown|h|4|||||27p|2i7|o
+Dunav Apartment House|h||||||2bu|2k4|o
+East Plaza Hotel|h|5||бул. Цариградско шосе 28|1113||233|2te|o
+Edona|h|||бул. Сливница 172|||2ck|2i3|o
+Elate Plaza|h||||||1xc|2wm|o
+Elegance|mh||||||2bm|2g8|o
+Elena|ah|||Любляна 46|1618||236|1z8|o
+Fashion|h|||Акад. Вера Мутафчиева|1407||1z0|2er|o
+Grand Hotel Millennium Sofia|h||||||26g|2fe|o
+Green Bar House|ah||||||28t|2gv|o
+Green Cube Capsule Hostel|ah||||||2da|2g9|o
+Guest House 32|ah||||||28w|2h2|o
+Guest House Helmut Boehme|h||||||1z0|2qx|o
+Hello Sofia Guesthouse|mh||||||2b5|2g0|o
+Hill Hotel|h|||бул. Джеймс Баучер 76Б|1407||23r|2h1|o
+Hostel Mostel|ah||||||29v|2fe|o
+Hostel N1 in Sofia|ah||||||2bk|2i4|o
+Hotel 007|h|3||Иван Димитров-Куклата 15|1415||251|2v1|o
+Hotel Amethyst|h||||||2bp|2hd|o
+Hotel Boutique 5|h|||бул. Ломско шосе 179|1229||2ma|27y|o
+Hotel Casablanca|h|2||Инж. Георги Белов 20|1712||1uh|2zb|o
+Hotel Europe|h|4||Лидице 1|1113||24u|2s6|o
+Hotel Montecito|h|||бул. Цариградско шосе 357|1138||1ub|36v|o
+Hotel Simona Complex Sofia|h|||Околовръстен път 721|1360||2mi|1y6|o
+Hotel Sylvia|h|||Софроний Врачански 149|||2e9|2g4|o
+Hotel ZOO|h|4||бул. Симеоновско шосе 6|1700||1zu|2lc|o
+Hotel Zenith|h|3|||||274|2hg|o
+Hotello|h||||||2ck|2hv|o
+Ibis|h|3|||||27n|32c|o
+Impresamente|h||||||1z3|2gh|o
+InterContinental|h|5|||||29f|2ke|o
+Introvert smart hotel|h||||||2bh|2hj|o
+Iskar|h||||||2ba|2in|o
+Iva|ah||||||2cn|2hi|o
+Ivory Tower Hostel|ah||||||2as|2gf|o
+Jordans|mo||||||1nv|33p|o
+Juno Hotel Sofia|h||||||29k|2hd|o
+Kiossev|h||||||1tr|2ph|o
+Kitchen59|h|||бул. Цар Борис III 59|||266|28o|o
+Km!|ah||||||2c1|2i5|o
+Kom|mh||||||2dw|2hh|o
+L'Opera House|h||||||2as|2k1|o
+Legends|h|4||бул. Черни връх 56|1407||218|2g2|o
+Les fleurs|h||||||29l|2h3|o
+Libera|ah|||Голям Братан 25|||21g|22d|o
+Lion|h||||||2ck|2i0|o
+M Star|mo||||||29t|2gq|o
+Magic Castle Hotel|h|||бул. Черни връх 29|1421||24z|2hj|o
+Maison Sofia Hotel|h|||Атанас Дуков 36|1407||21x|2j0|o
+Maxim Boutique Hotel|h||||||2cx|2i1|o
+Mercure|h|||бул. България 83|1404||206|27n|o
+Millennia|h||||||2f5|2fx|o
+Motel-Camping Route 80|mo||||||2yo|1ag|o
+Moto Guest House|mh|||Св. Св. Кирил и Методий 180|1303||2cv|2dj|o
+No 129|h||||||2b4|2gr|o
+Novita|h||||||1y8|27o|o
+Novotel|h||||||1zy|2yf|o
+Peterson|h||||||2bo|2hi|o
+Pop Bogomil|h||||||2cd|2j8|o
+Ramada Sofia|h|||бул. Княгиня Мария Луиза 131|1202||2dq|2hh|o
+Rosslyn Thracia Hotel Sofia|h||||||29f|2gi|o
+RotasaR|h||||1113||24q|2s7|o
+Scotty's Boutique Hotel|h|3||Екзарх Йосиф 11|1000||2bi|2h3|o
+Sense Hotel Sofia|h||||||29q|2k2|o
+Sentro|h||||||29d|2gp|o
+Sky Way|h|||Момина сълза 14А|||1np|2ls|o
+Smart Hostel Sofia|ah||||||2bd|2jo|o
+Social Sofia|mh||||||292|2fy|o
+Sofia Palace Hotel|h||||||2a6|2fy|o
+Sofia Peace Hostel|ah||||||29k|2g6|o
+Sofia Place Hotel|h|3|||||293|2h7|o
+St. George|h||||||28o|2g2|o
+Terminus Hotel|h|||бул. Христо Ботев 154|1202||2e8|2gm|o
+The Moon Boutique Hotel|h|||бул. Патриарх Евтимий 10|||286|2iw|o
+The Place|mh||||||2bk|2eo|o
+Twain|h||||||2db|2i0|o
+Urban Stay Sofia|mh|||Панагюрище 19|1202||2cx|2jh|o
+VIP Flat 5 Minutes Zaimov Park|h|||Драговица 21А|||29z|2qc|o
+Victory apartments|ah||||||2az|2nn|o
+Villa Boyana|h||||||1wl|224|o
+WN Lab Hotel|h|||Д-р Йордан Йосифов 1А|1700||1ye|2o9|o
+easyHotel|h|1||Алдомировска 108|1309||2bk|2c1|o
+spetema hotel|h||||||2sw|1ib|o
+Акорд|h||||||2cq|2qp|o
+Александрия|h||||||27q|1u7|o
+Анастасия Резидънс|h|||Славовица 51|1404||22b|296|o
+Арена ди Сердика|h|5||Будапеща 2-4|1000||2am|2j7|o
+Арт Плаза|h||||||28e|2gz|o
+Арте хотел|h|||бул. Княз Александър Дондуков 5|||2as|2i9|o
+Астра|h||||||2ef|2v6|o
+Брезовица|h||||||1hx|2f7|o
+Вега|h|4||бул. Д-р Г. М. Димитров 75|||1zz|2ol|o
+Вила Спаго|h|||Никола Крушкин-Чолака 63|||1e5|2s5|o
+Витоша Парк Хотел|h|4||Росарио 1|1700||1ze|2q2|o
+Витоша Тюлип|h|3||пл. Цар Иван Александър 1|||1rl|2e4|o
+Галиани Хостел|ah|||бул. Христо Ботев 70|1303||2bf|2fw|o
+Грами|h||||||1t6|2vt|o
+Гранд Хотел София|h|5||Ген. Гурко 1|1000||29p|2i8|o
+Дебора|h||||||1gb|2sr|o
+Диана|h||||||1rd|2g4|o
+Диана 3|h|2||Никола Габровски 1|||21y|2oh|o
+Дитер Хотел|h||||||28e|2i4|o
+Дом на Учения|h|||бул. Шипченски проход 50|1113||24y|2tq|o
+Елит|h|||Хмел 15|||1rt|2fp|o
+Елит|h||||||382|1qd|o
+Ени|ah||||||2cf|2hq|o
+Жасмин|h|3||бул. Симеоновско шосе 152|||1q0|2kd|o
+Здравец|h||||||1ni|2ld|o
+Зора|h||||||28a|2al|o
+Илина|mh|||Капитан Димитър Списаревски 60|1592||20c|31q|o
+КООП Хотел|h|4||Искър 30|1000||2ba|2jm|o
+Какач|ah||||||2ok|22z|o
+Капри|h|2||Хан Омуртаг 76|1124||27s|2pb|o
+Класик|h||||||1qm|2es|o
+Княз Борис|h|2|||||2cn|2ha|o
+Комплекс Копитото|h||||||1tk|1wv|o
+Комплекс Перла|h||||||31y|2ju|o
+Къща Огоста|h|||Огоста 5|1124||27w|2ne|o
+Къща за гости Тора Бора|mh||||||1j1|33t|o
+Къщата|h||||||27x|2gc|o
+Леда|h|||Св. Св. Кирил и Методий 28|1202||2ca|2jl|o
+Макси|h|||бул. Симеоновско шосе 110|||1v1|2kv|o
+Мег-Лозeнец|h|3||Крум Попов 84|1421||25g|2hn|o
+Мерсина|h|||Матей Преображенски 10|||2h1|1xv|o
+Мотел Юбим|mo||||||2na|1sz|o
+Ники|h|3|||||28r|2fy|o
+Оборище 63|h|||Оборище 63|1504||29s|2nz|o
+Одаджийски|h|||Ваклинец 20|||1py|2fu|o
+Оливс Сити Хотел|h|||Проф. Христо Вакарелски 1А|||1zl|2ne|o
+Парк хотел Москва|h|3|||||240|2ov|o
+Парк-хотел Амфора|h|||405|||1zb|1tk|o
+Перла|h|||Захари Зограф 55|||1q4|2h2|o
+Простор|h||||||1g7|2a1|o
+Рила|h||||||2a4|2hr|o
+Романс|h||||||2cu|2cn|o
+Света София|h|4||Пиротска 18|1301||2bb|2gl|o
+Семеен Хотел “Орхидея”|h|||Ангел Букурещлиев 9|||1r5|2el|o
+Семеен хотел Далис|h|2|||||247|2a1|o
+Симона|h|||бул. Инж. Иван Иванов 10|1379||29h|29r|o
+Славянска беседа|h|3|||||29k|2j7|o
+Табаско|mh||||||27h|2bn|o
+Таити|ah||||||1zl|1tk|o
+Тихия кът|h||||||1ub|1ov|o
+Триада|h|4||Венера 5|||26x|2t6|o
+Фаворит|h|||Княз Борис I 193|1202||2d8|2hd|o
+Фантазия|h|3||бул. Президент Линкълн 92|||27p|1ua|o
+Форум|h|4|||||26y|2al|o
+Хостел Е-Спорт|ah|||Цар Симеон 14|||2c3|2k9|o
+Хостел Сердика|ah|||Арх. Петко Момчилов 2|||28j|28v|o
+Хотел "Хюндай"|h|3|||||1k2|2c9|o
+Хотел АТМ|h|2||бул. Цариградско шосе 131|1784||1z3|2zw|o
+Хотел АмстердамЪ|h|||Проф. Георги Павлов 37|1111||263|2ry|o
+Хотел Аякс|h|||Ангел Каралийчев 10|||1x6|2jq|o
+Хотел Боерица|h||||||1k2|1xz|o
+Хотел Брод|h|3||бул. Симеоновско шосе 66|1700||1xg|2l6|o
+Хотел Будапеща|h|||Будапеща 92А|1202||2df|2ir|o
+Хотел Витоша|h|||Елена Снежина 16|||1qq|2e1|o
+Хотел Галант|h|||Самоковско шосе 122 A|1137||1mt|32s|o
+Хотел Горна баня|h|3||Перуника 1А|||257|1tv|o
+Хотел Драгалевци Спа|h|4||Карнобатски проход 1|1415||1s8|2es|o
+Хотел Дрийм|h|3||бул. Александър Малинов 74|||1u2|2ut|o
+Хотел Еден|h||||||1gk|2a7|o
+Хотел Ела|h||||||1nu|2kk|o
+Хотел Елица|h||||||1o1|1v8|o
+Хотел Каньон|h|3||бул. Александър Малинов 45|||1wo|2x0|o
+Хотел Кибелла|h||||||24z|2sf|o
+Хотел Клуб Владая|h||||||1uw|1et|o
+Хотел Маринела София|h|||бул. Джеймс Баучер 100|1407||23n|2gj|o
+Хотел Медик|h|||Хан Пресиян 2|||26c|2do|o
+Хотел Морени|h|4|||||1gb|29f|o
+Хотел Надежда|h|3||Хан Кубрат 69|1229||2k5|278|o
+Хотел Панчарево|h||||||1je|340|o
+Хотел Св. Георги|h||||||1lc|2ig|o
+Хотел „Сити Авеню“|h|||Осогово 49|||2bj|2dl|o
+Хотел-пицария Къщата|h||||||2y6|31e|o
+Хотел-ресторант|h||||||2nt|1rl|o
+Хотел-ресторант Еди|h|3|||||1rs|2ds|o
+Цар Асен|h|1|||||27x|2g2|o
+Цура|ah||||||2cm|2hu|o
+Чаирите|h|||бул. Симеоновско шосе 267|||1le|2oo|o
+Шанс|h|2||Св. Св. Кирил и Методий 96|||2c7|2hi|o
+Шипка|h|3|||||28v|2cz|o
+Ягода 88|h|3||Акад. Димитър Ангелов 4|1434||1p0|2lr|o
+м-л Ханче Брезите|mo||||||yr|2t9|o
+мотел Божур|mo||||||2op|1qm|o
+хостел Работник|ah|||Арх. Петко Момчилов 4|1379||28f|28g|o
+Appartement touristique (nom non renseigné)|ap||||||2bw|2iv|mo
+Appartement touristique (nom non renseigné)|ap|||Dobrudzha 1|||29b|2jo|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2ea|2gf|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2bz|2gu|mo
+Canape Connection|ap||||||279|2ig|mo
+Cute and Cozy Flat|ap||||||2bq|2a2|mo
+HD House|ap||||1510||2dd|2ns|mo
+Hôtel (nom non renseigné)|h||||||215|3kt|mo
+Hôtel (nom non renseigné)|h|||Кумините 3|1415||1r7|2d3|mo
+Hôtel (nom non renseigné)|h||||||2cw|2tj|mo
+Hôtel (nom non renseigné)|h||||||1u7|372|mo
+Hôtel (nom non renseigné)|h|||24|||2md|22s|mo
+Il Mondo Apartments|ap||||||282|2if|mo
+Kamy-Sophia Apartment|ap|||Акад. Йордан Трифонов 8В|||1zq|2nl|mo
+Lion Apartment House|ap||||||232|2fi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1zn|3kx|mo
+Merchants House|ap||||||28w|2g9|mo
+Mon Ami Apart|ap|||Акад. Борис Стефанов 8|1700||1y3|2n0|mo
+Santa Sofia|ap||||||2aw|2h8|mo
+Serdica Rooms|ap||||||2aw|2h9|mo
+The rainbow 8|ap|||бул. Стефан Стамболов 48|1202||2c2|2gw|mo
+Visito Aparthouse|ap|||Дунав 86|||2d9|2jr|mo
+Vitosha Apartments|ap|||Цар Асен 35|||294|2gm|mo
+Vitosha Downtown Apartments|ap||||||29m|2gr|mo
+easyApartments|ap|||Панагюрище|1202||2cw|2jr|mo
+София Централ Апартхотел|ap||||||29s|2er|mo

@@ -1,0 +1,13 @@
+@bg_chepelare|41.6|24.5|bg|Чепеларе
+Семеен Хотел Айвън|h|3|15|Прогрес 6|4850||xz|1eh|o
+Borika|h|||улица Борис Гаджуров 53|4850||xf|1dm|o
+Rodopi Nook Guesthouse (correct position)|h||||||zz|1e5|o
+Апарт Хотел ВАНАЛЕК|h||||||uj|1gv|o
+Метеор|h|3|||||y3|1fs|o
+Родопски дом|h||||||z3|1el|o
+Савов|h||||||zf|1ft|o
+Хотел Йола|h|||Мурджовска|4850||103|1fe|o
+Хотел КРИС|h|||Кирил Маджаров 23|||xq|1ea|o
+Чепеларе|h||||||yz|1fm|o
+Boris;s Guest Apartment|ap|||Атанас Пепеланов 6|||10f|1g7|mo
+Hôtel (nom non renseigné)|h||||||104|1fd|mo

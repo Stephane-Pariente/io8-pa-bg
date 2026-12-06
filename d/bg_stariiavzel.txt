@@ -1,0 +1,8 @@
+@bg_stariiavzel|42.5|27.6|bg|Стария възел
+Barco Del Sol|h||||||1in|u5|o
+Bravo 5|h||||||1is|u3|o
+Family Hotel Romantik|h|||1-ва|8240||1io|tk|o
+Ryor|h||||||1ip|u0|o
+Veris|h|3|||||1is|u9|o
+Bratanov Central Plaza apartments|ap||||||1il|tu|mo
+Hôtel (nom non renseigné)|h|||54|||1il|u4|mo

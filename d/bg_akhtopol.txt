@@ -1,0 +1,34 @@
+@bg_akhtopol|41.9|27.7|bg|Ахтопол
+Agata Beach|h|||Черно Море 37|8280||1k0|1vq|o
+Ahtopol Beach|mh|2||Георги Кондолов|8280||1k9|1ue|o
+Genesis|h||||||1jv|1v1|o
+Hotel Eskada Beach|h|2||Георги Кондолов 1|||1jy|1un|o
+Maritime|h|||Васил Левски 17|8280||1jp|1u3|o
+Rainbow|h||||||1pn|1jk|o
+Sirena|h|2|||||1ju|1u6|o
+Каса Парадисо|h|||Георги Кондолов|8280||1ka|1ue|o
+Райски кът|h||||||1p1|1k4|o
+Резвая|mh|||Резвая 2|8280||1j1|1ur|o
+Санта Мария|h||||||1k5|1u0|o
+Семеен хотел Кайлас|h|3|||||1ir|1vz|o
+Хотел Валди|h|||Черно Море 22А|||1k0|1vy|o
+Хотел Невен|h|4|||||1iv|1w0|o
+Chalet (nom non renseigné)|ch||||||1jj|1rr|mo
+Chalet (nom non renseigné)|ch||||||1jm|1qy|mo
+Chalet (nom non renseigné)|ch||||||1j2|1t1|mo
+Chalet (nom non renseigné)|ch||||||1jo|1tk|mo
+Chalet (nom non renseigné)|ch||||||1j6|1r0|mo
+Chalet (nom non renseigné)|ch||||||1j0|1rs|mo
+Chalet (nom non renseigné)|ch||||||1j1|1sd|mo
+Chalet (nom non renseigné)|ch||||||1jl|1sc|mo
+Chalet (nom non renseigné)|ch||||||1is|1r3|mo
+Chalet (nom non renseigné)|ch||||||1io|1rk|mo
+Chalet (nom non renseigné)|ch||||||1i8|1rh|mo
+Chalet (nom non renseigné)|ch||||||1ie|1s2|mo
+Chalet (nom non renseigné)|ch||||||1k1|1u5|mo
+Chalet (nom non renseigné)|ch||||||1ki|1u4|mo
+Hôtel (nom non renseigné)|h||||||1j2|1ub|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fx|18g|mo
+Maison d'hôtes (nom non renseigné)|mh|||Кирил и Методий 12А|||1iw|1ua|mo
+Maison d'hôtes (nom non renseigné)|mh|||Свети Никола 2|||1jv|1ul|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jj|1u2|mo

@@ -1,0 +1,34 @@
+@bg_autres|42.1|22.3|bg|Bulgarie
+Carpe Diem|h||||||7dd|125g|o
+Gold|h||||||ccx|k0r|o
+Guest House Villa Elma|mh||||||924|12lg|o
+Hotel Zora|h||||||cy8|b0g|o
+Istar|h||||||cyo|b0i|o
+Ivanoff|h||||||bor|nhk|o
+Kомплекс Ханът|h||||||92g|1497|o
+Rai|mo||||||cnq|c67|o
+Valchevi|mh||||||cxi|b3a|o
+Бялата къща|h||||||3u0|s6c|o
+Гюрлата|h||||||77u|11tc|o
+Дом Евчо|mh||||||eo5|wq|o
+Езерото|h||||||6rv|12ru|o
+Зеленика|mh||||||1ih|11h6|o
+Комплекс Белведере|h||||||6sw|12sq|o
+Комплекс Горочевци|mh||||||4mx|29t|o
+Комплекс Мимоза|h||||||6sz|12s8|o
+Комплекс Шерба|h||||||6v6|142p|o
+Къща за гости Камелия|h||||||6sx|12se|o
+Къщата на езерото|h||||||6s0|12ry|o
+Мотел Провадия 3*|mo||||||8dm|13on|o
+Слищовци|mo||||||5ge|1c7|o
+Хижа Горски Извор|mh||||||9ty|14ng|o
+Хотел "Калето"|h||||||bqo|ni8|o
+Хотел "Яница"|h||||8900||316|sne|o
+Хотел Ярловци|h||||||5g2|1ys|o
+Хотелски комплекс Божура|h||||||1iw|11gt|o
+Хотелски комплекс Страндзха парк|h||||||1in|11ht|o
+100 бора|ch||||||3p1|sh4|mo
+Hôtel (nom non renseigné)|h||||||bns|nmt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2zx|sir|mo
+Maison d'hôtes (nom non renseigné)|mh||||||3gc|sic|mo
+Old Catfish|ch||||||bo4|ohw|mo

@@ -1,0 +1,12 @@
+@bg_pazardzhik|42.0|24.1|bg|Пазарджик
+Exotic|mh||||||1fv|1ri|o
+Forum|h|||Бул. Стефан Караджа 88|4400||1j1|1v7|o
+Hebar Hotel|h||||||1gk|1t8|o
+Вионас|h||||||1mu|1j2|o
+Тракия|h||||||1gn|1sr|o
+Хотел "Елбрус"|h||||||1gy|1th|o
+Хотел "Примавера 2"|h||||||1hi|1sm|o
+Хотел "Примавера"|h||||||1h7|1sy|o
+Хотел-ресторант Старата Къща|h|||Димитър Греков 6|||1fd|1ru|o
+Hôtel (nom non renseigné)|h||||||1hf|1sm|mo
+Hôtel (nom non renseigné)|h||||||1ii|1pb|mo

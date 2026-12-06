@@ -1,0 +1,9 @@
+@bg_godeia|42.8|22.9|bg|Годея
+Вила "Алфа"|h||||||1et|2gc|o
+Вила "Хасиенда"|h||||||1eu|2gg|o
+Къща за гости Златен Рог|h||||||1ep|2g1|o
+Forest Houses|ap||5||2240||1iy|1bp|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1oh|143|mo
+Chalet (nom non renseigné)|ch||||||2ab|1d1|mo
+Hôtel (nom non renseigné)|h||||||1ek|1rw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ol|144|mo

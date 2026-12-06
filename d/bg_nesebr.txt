@@ -1,0 +1,135 @@
+@bg_nesebr|42.5|27.5|bg|Несебър
+Sol Marina Palace|h|4|128|Иван Вазов 7|||18a|1pq|o
+МПМ Хотел Арсена|h||94||||17h|1o4|o
+Villa Cveti|mh||22|жк.Черно Море 3 96|8230||171|1kv|o
+Afrodita|mh||||||16d|1i5|o
+Amadeus|mh||||||16d|1i2|o
+Ankora|h||||||16c|1i0|o
+Aqua Paradise Resort|h||||||17a|1fv|o
+Aurelia|h||||||161|1gz|o
+Belvedere|h||||||18w|1pt|o
+Boulevard|h|||Иван Вазов 14|||17v|1ny|o
+Cantilena|h||||||16m|1i2|o
+Castro Mesembria|h|||Рибарска 2|||17x|1ss|o
+Char|h|||Любен Каравелов|||18k|1ow|o
+Coфия|h||||||164|1h3|o
+Del Mar|h||||||16s|1ik|o
+Detelina|mh|||Христо Ботев 19|||18k|1ol|o
+Discret|mh||||||16a|1hr|o
+Dolce Vita Residence|h|||Иван Вазов 48|8230||16c|1hd|o
+Dreams|h|||Г.С.Раковски 29a|||18q|1on|o
+Elegance|h||||||169|1hi|o
+Elizabeth|h||||||169|1hg|o
+Elsy|mh||||||16d|1ic|o
+Family Hotel Victoria|h|||22a|||18p|1ty|o
+G|mo||||||17y|1sd|o
+Gloria|mh||||||191|1pe|o
+Grant Plaza|h||||||18g|1oa|o
+Harmony Beach|h||||||166|1h9|o
+Hotel Andreev|h||||||18x|1ob|o
+Hotel Prince Cyril|mo|||Славянска 9|8231||18i|1tu|o
+Hotel Rony|mo|||Чайка 1|8231||17x|1s6|o
+Hotel Saint George|mo|||Садала 10|8231||18m|1tr|o
+Hotel St. John Nesebar|mo|||Митрополитска 19a|8230||188|1sz|o
+Karel|h||||||16d|1hq|o
+Kirios|mo|||Емона 17|8230||18h|1ub|o
+Linoff|h|||Христо Ботев 24|||18k|1oh|o
+Mellia6|mh||||||16q|1kk|o
+Nessebsr|mo|||Цар Симеон|8231||17v|1sn|o
+Night Panorama|h|||Хан Крум 14|||194|1p8|o
+Onyx|mh|||Дюни 9|||19a|1nv|o
+Panorama Blue Family|h|3|||||188|1ss|o
+Paradiso|h||||||19x|1nx|o
+Petrov Famile Hotel|h||||||169|1ho|o
+Quest House St. Sofia|mo||||||18o|1tz|o
+Red House|mh||||||18k|1po|o
+Royal Blue Resort|mo|||Емона 31|8231||18e|1uk|o
+Royal Family Hotel|h||||||16i|1i5|o
+Seagull Hotel|mo|||Крайбрежна 4|8231||18a|1ss|o
+Semeen Hotel Lebed|mo|||Аврора 8A|8230||18j|1u5|o
+Sol Nesebar Palace|h|5|||||16o|1jf|o
+Sol Nessebar Bay|h|4||Иван Вазов|||16i|1js|o
+Sol Nessebar Mare|h|4||Иван Вазов|||16l|1j1|o
+Sol Nessebar Palace|h|4||Иван Вазов|||16o|1jf|o
+St. Nikolas|h||||||189|1sq|o
+St. Nikolay hotel|mo|||Крайбрежна 32|8231||18i|1uf|o
+Stankoff Hotel|mo|||Жана Чимбулева 8|8230||18b|1sw|o
+Staria Grad|mo|||Staria Grad|8230||18c|1uj|o
+Studios Sea Viwe|mo|||Нептун 10|8231||18b|1ue|o
+TC Apartments NESSEBAR|mo||||8230||18l|1pt|o
+The Mill Boutique Hotel|h|5||Archaeological Park 2|||18b|1qc|o
+The White House Guest House|h|||Цар Симеон 2|8231||17z|1sq|o
+Tony|h|3|||||18n|1ts|o
+Trinity Sea Resident|mo|||Венера 8|8231||18d|1te|o
+Vanini|h||||||196|1o8|o
+Victoria|h|3||Крайбрежна 22a|||18o|1u2|o
+Villa Azzura|h||||||18a|1u5|o
+Villa Azzura-Nessebar|mo|||Митрополитска 45|8231||18c|1u4|o
+Villa Denta|mh||||||17m|1l2|o
+Villa Elegance|mh||||||16h|1i8|o
+Абордаж|h|||Изгрев 21|||197|1ph|o
+Александров Резиденс|h||||||190|1or|o
+Апартаменти Аполон, к-с Аполон Несебър|h||||||16l|1h4|o
+Арсена|h||||||17h|1o3|o
+Валенсия Гардънс|h||||||184|1p1|o
+Виго|h||||||186|1pa|o
+Виена|mh||||||16f|1ib|o
+Вила Богданов|h||||||18g|1pn|o
+Герджика|h|||Младост 32|||18l|1nc|o
+Джулия|h||||||19b|1p1|o
+Досев|h|||Св.Кирил и Методий 11|||18t|1pd|o
+Драмчев|h|||Г.С.Раковски 14|||18t|1ou|o
+Евридика|h||||||169|1hl|o
+Екатерина|mh|||Любен Каравелов 26|||18k|1on|o
+Елена Палас|h||||||192|1on|o
+Златна рибка|h|||Иван Вазов 37|||17t|1o2|o
+Изгрев|h|||Изгрев 31|||19d|1p2|o
+Каза Здрава|h|||Изгрев 23|||199|1pe|o
+Катя|mh||||||18y|1pj|o
+Квартира Николови|h|||Еделвайс 5|8230||18t|1nm|o
+Корал|h|||Любен Каравелов 20|||18k|1os|o
+Мариета палас|h|||Любен Каравелов 15|||18i|1nu|o
+Марина|mh||||||16b|1id|o
+Мария|mh|||Младост 74|||182|1mn|o
+Мелса|h|||Г.С.Раковски 10|||18s|1oy|o
+Мелса Кооп|h|||Иван Вазов 17|||185|1oo|o
+Месембрия|h|||Любен Каравелов 20|||18l|1ou|o
+Мираж|h|||Перла 6|||17n|1od|o
+Мистрал|h||||||198|1oz|o
+Монте Кристо|h||||||18b|1td|o
+Несебър|h|||Христо Ботев 15|||18o|1ol|o
+Нощна Панорама|h||||||194|1p8|o
+Орфей|h|||Св.Кирил и Методий 13|||18u|1pa|o
+Пандора|mh|||Христо Ботев 5|||193|1ol|o
+Панорама Бийч|h|||Иван Вазов 9|||188|1pj|o
+Парк хотел Оазис|h|||Иван Вазов 5|||17y|1ob|o
+Пинкови|mh||||||16b|1i6|o
+Попови|mh|||Св.Кирил и Методий 6|||190|1p3|o
+Почивна станция на Светия синод|h||||||17k|1ns|o
+При Батко|mh||||||179|1ka|o
+Сандор|h|||Г.С.Раковски 18|||18t|1or|o
+Св. Пантелеймон|h|3|||||154|1lk|o
+Свети Йоан Несебър|h|4|||||188|1sz|o
+Свети Стефан|h||||||17s|1st|o
+Святой Георгий|h||||||19k|1ob|o
+Семеен хотел "Анкора"|h|||Аурелия 35|8230||16c|1i0|o
+Семеен хотел Къртеви|h||||||16a|1i0|o
+Стаи с морски изглед|mh||||||185|1on|o
+Старият кестен|mh|||Перла 3|||17s|1o3|o
+Старият орех|h|||Г.С.Раковски 12|||18s|1ow|o
+Стоева|h|||Васил Левски 6|||197|1pa|o
+Стоянови|h|||Любен Каравелов 1|||18k|1oz|o
+Топалов|mh||||||188|1ox|o
+Тринити|h||||||18g|1te|o
+Феста Панорама|h||||||19r|1o7|o
+Хотел R&G|h||||||18m|1p5|o
+Хотел Аполон Несебър|h|||9|8230||16e|1gh|o
+Хотел Хавай|h||||||169|1hw|o
+Шанс|h||||||19j|1or|o
+андрей|h||||||17s|1kb|o
+хотел „Италия“|h|||Св.Кирил и Методий 19|8230||18w|1ou|o
+Hôtel (nom non renseigné)|h||||||18r|1px|mo
+Motel (nom non renseigné)|mo||||||18q|1nt|mo
+Motel (nom non renseigné)|mo||||||18i|1u9|mo
+Аврора|ap|||Иван Вазов 46|||168|1h5|mo
+Вила Флоранс|ap|||Кв.Черно Море 3,N 96 96|8230||171|1kv|mo

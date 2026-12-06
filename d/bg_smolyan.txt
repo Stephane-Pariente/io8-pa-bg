@@ -1,0 +1,4 @@
+@bg_smolyan|41.5|24.5|bg|Smolyan
+Oak Residence Hotel & Relax|h||||||ww|1b4|o
+Власовъ|h|||Pamporovo|4870||125|1hw|o
+Мурсалица|h||||||11v|1j1|o

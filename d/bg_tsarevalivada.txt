@@ -1,0 +1,13 @@
+@bg_tsarevalivada|42.8|25.2|bg|Царева ливада
+The Legends Art & Forest|mh||||||yy|1m1|o
+Жълтицата|h||||||15f|1iw|o
+Каменни Пътеки|h||||||167|1j5|o
+Комплекс "Асеневци"|h|||Цар Асен 4|||12j|1zc|o
+Комплекс "Куклите"|h||||||117|1z8|o
+Комплекс Поп Харитон|h||||||18a|1rt|o
+Хижа «Бачо Киро»|mh||||||15j|1s4|o
+Хотел Дряново|h||||||18l|1rz|o
+Четирите Къщи|h||||||16y|1jx|o
+Hôtel (nom non renseigné)|h||||||15u|1sd|mo
+Hôtel (nom non renseigné)|h||||||12z|203|mo
+Hôtel (nom non renseigné)|h||||||12w|21m|mo

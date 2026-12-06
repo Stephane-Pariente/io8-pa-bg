@@ -1,0 +1,5 @@
+@bg_iundola|41.9|23.7|bg|Юндола
+Студентски комплекс Юндола|h||||||19o|16n|o
+Hôtel (nom non renseigné)|h||||||1av|164|mo
+Villa Latinka|ch||||4629||198|18p|mo
+Вила Бошнакови|ch||||4629||19t|15k|mo

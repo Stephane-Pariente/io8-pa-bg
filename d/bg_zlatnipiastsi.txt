@@ -1,0 +1,60 @@
+@bg_zlatnipiastsi|43.1|27.9|bg|Златни пясъци
+Meliá Grand Hermitage|h|5|727||||1gs|13y|o
+DoubleTree by Hilton Hotel Varna - Golden Sands|h|5|196|Alley 3|9007||1do|12f|o
+Aphrodite Hotel|h|4|||||1ek|12t|o
+Astoria|h|4|||||1h5|14d|o
+Astoria Mare|h|4|||||1h9|14a|o
+Dolce Vita Sunshine|h|4|||||1ct|12g|o
+Gladiola|h||||||1en|13h|o
+Gradina|h|3|||||1d1|12h|o
+Helios Spa & resort|h||||||1du|12a|o
+Holiday Park|h||||||1d3|12a|o
+Hotel Regina|h|||Golden Sands 9007|||1e2|12g|o
+Izvora|h|3|||||1g0|146|o
+La Vue|h||||||1br|125|o
+Odessos Park|h||||||1dq|134|o
+Pliska|h||||||1da|12j|o
+Preslav|h||||||1d7|12z|o
+Sirena Sea View Apartments|h||||||1ga|14b|o
+Sofia|h||||||1dw|132|o
+Sunny Warzava|h|3|||||1ei|12f|o
+bona vita spa hotel|h||||||1dv|138|o
+Амбасадор|h||||||1dk|13d|o
+Арена Мар ****|h||||||1ec|134|o
+Астера|h||||||1e7|13h|o
+Атлас|h|4|||||1ed|12o|o
+Бийч бар Империал|h||||||1cv|13o|o
+Бонита|h||||||1dt|13l|o
+Варшава|h|2|||||1ej|12g|o
+Вива|h||||||1dg|12e|o
+Вистамар|h||||||1hm|14l|o
+Елена|h|4|||||1de|12o|o
+Златна Котва|h||||||1gh|14a|o
+Калиакра Палас|h|4|||||1hc|14j|o
+Камчия Парк|h||||||1e3|12u|o
+Кафе градина Империал|h||||||1cz|13m|o
+Кини парк|h||||||1c1|11z|o
+Конферент Империал|h||||||1d5|13m|o
+Марина Гранд Бийч|h||||||1e0|13h|o
+Никеа парк|h||||||1bu|11m|o
+Оазис|h||||||1hb|13g|o
+Одесос|h||||||1dk|12z|o
+Перуника|h||||||1e5|132|o
+Ресторант Лотос|h||||||1cu|13c|o
+Ресторант Нимфа|h||||||1dg|13r|o
+Рива|h||||||1es|12l|o
+СПА център Империал|h||||||1cz|13g|o
+СПА център Ривиера Бийч|h||||||1bn|12k|o
+Танго|h|2|||||1bz|11g|o
+Тинтява|h|3|||||1em|135|o
+Хавана|h||||||1er|12b|o
+Хотел Империал|h||||||1d3|13l|o
+Хотел Лотос|h||||||1cr|13a|o
+Хотел Нимфа|h||||||1dc|13q|o
+Хотел Оазис|h||||||1c5|12z|o
+Хотел Ривиера Бийч I|h||||||1bt|12o|o
+Царевец|h||||||1e7|12e|o
+Чайка|h||||||1cc|12e|o
+Черно море|h||||||1cm|11z|o
+Шипка|h||||||1du|12q|o
+Luxury Apartment Zlatna kotva|ap||2||9007||1gg|14b|mo

@@ -1,0 +1,9 @@
+@bg_srebarna|43.9|26.8|bg|Srebarna
+Babinata Kashta Srebarna|mh||8|Lilia 3|7587||1j4|208|o
+Danube Pearl|h||||||1pi|161|o
+Danube Pearl|h||||||1ry|15b|o
+Euroclub|h||||||1uo|1se|o
+Hotel "Danube Lodge" "Дунавски кът"|h||||||1hi|21i|o
+Hotel Diva|h||||||1hw|21c|o
+Kalimaritsa|h|||ul. Stratsin 17|||1qd|1tv|o
+Ученическо общежитие|h||||||102|1oe|o

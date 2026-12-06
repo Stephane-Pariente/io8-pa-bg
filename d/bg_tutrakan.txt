@@ -1,0 +1,5 @@
+@bg_tutrakan|43.9|26.4|bg|Тутракан
+Pensiunea Bicova|mh||||||15u|1mi|o
+Лодката|h|||Рибарска 82|||16d|1oe|o
+Хотел ресторант "Палермо"|h|||Симеон Папазов 3|7600||15b|1pw|o
+Hôtel (nom non renseigné)|h||||||uh|sh|mo

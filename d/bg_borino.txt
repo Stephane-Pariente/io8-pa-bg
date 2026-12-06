@@ -1,0 +1,5 @@
+@bg_borino|41.5|24.1|bg|Borino
+Hotel Elegance|h|||улица „Родопи" 3|4824||1dv|1jw|o
+Hotel-Restaurant "Daisy"|h||||`4824||1es|1i5|o
+Мелиса|mh||||||1fh|1i6|o
+Рибарска къща "Перика"|mh|||Централна 2|||1f5|1hm|o

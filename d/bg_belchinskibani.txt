@@ -1,0 +1,5 @@
+@bg_belchinskibani|42.2|23.3|bg|Белчински бани
+Spa-Hotel Belchin Garden|h||||2024||19n|v6|o
+Villa Betty|mh||||||1ar|v7|o
+Белчинска гледка|h||||||1a3|tg|o
+Motel (nom non renseigné)|mo||||||14w|tm|mo

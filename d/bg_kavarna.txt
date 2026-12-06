@@ -1,0 +1,36 @@
+@bg_kavarna|43.2|28.1|bg|Каварна
+Aparthotel Kaliakria Resort|h||||||1oh|1dd|o
+Aparthotel Royal Cove|h||||||1ns|1yl|o
+Apartment Complex Kavarna Hills|h||||||1oh|1ya|o
+Apartments Kavarna Paradise|h||||||1nu|1yu|o
+Diving center Poseidon|mh||||||29p|3qf|o
+Hotel Tyulenovo|h|||12 str. 2|||29y|3qq|o
+Kakadu|h||||||1sq|1uj|o
+Royal Grand Hotel and Spa|h||||||1ne|1yt|o
+Topola Skyes Golf&Spa Resort|h||||||1oa|1cn|o
+Victoria Park|h||||||1s6|1vu|o
+Villa Bizone|h||||||1ng|1zd|o
+Villa Valenti|h||||||1nh|1z4|o
+Акре|mh||||||1l6|2dk|o
+Амбър|h||||||29z|3qh|o
+Венера|h||||||1nm|1yw|o
+Вилла "Алегра"|h||||||1nj|1y4|o
+Делфина|h||||||29v|3qd|o
+Каварна|h||||||1o2|1ym|o
+Комплекс Калитеа|h||||||1mw|20f|o
+Комплекс Нептун|h||||||1o0|1yx|o
+Комплекс Свети Георги|h|||бул. България 2|||1t9|1po|o
+Комплекс вили Калиакра и Градина|h||||||1he|2do|o
+Монако|h||||||1nm|1zk|o
+Наш дом|mh||||||1s4|1wi|o
+Орбита|h||||||29u|3qa|o
+Резиденция Виктория|h||||||1o8|1z0|o
+Русе|h||||||1ll|2ch|o
+Старо време|mh||||||2a1|3or|o
+Стони-77|h|||Георги Кирков 21|||1tt|1u2|o
+Hôtel (nom non renseigné)|h||||||1oo|1ym|mo
+Hôtel (nom non renseigné)|h||||||1ng|1za|mo
+Hôtel (nom non renseigné)|h||||||1nx|1z0|mo
+Hôtel (nom non renseigné)|h||||||1mb|233|mo
+Maison d'hôtes (nom non renseigné)|mh||||||29n|3qj|mo
+Villa Bulgari|ch||||||1j6|2fm|mo

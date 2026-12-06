@@ -1,0 +1,69 @@
+@bg_pomorie|42.4|27.4|bg|Поморие
+Alciona Beach|h||||||18v|1vo|o
+Blue Bay Palace|h||||||18u|1j1|o
+Boutique Rose Gardens|h|||Тимок 11|8200||19m|1up|o
+Coral|h||||||18w|1u4|o
+Elly|h|||Цар Освободител 17|8200||179|1w8|o
+Hotel Elite|h||||||16w|1w1|o
+Hotel Fiesta|h||||||19w|1m4|o
+Hotel Zeus|h||||||17e|1vl|o
+Inter Holiday Apartments|mh|||АрдаЦентър 2А|8200||18t|1vd|o
+Marina Holiday Club Hotel|h|||Княз Борис I 228|||19g|1jr|o
+Olymp|h|||Пейо Яворов 24|8200||16n|1vi|o
+Regata|h||||||189|1w1|o
+Salt Lake Pomorie|h|||Европа 22|8200||18v|1vb|o
+Shemesh|h||||||175|1vx|o
+Sofia Family Hotel|h||||||17l|1vy|o
+Sunny Bay|h||||||189|1w6|o
+Sunset Resort|h|5|||||19c|1kv|o
+Sunset Resort Alpha|h||||||190|1ke|o
+Sunset Resort Beta|h||||||198|1ke|o
+Sunset Resort Delta|h||||||19j|1kw|o
+Sunset Resort Eta|h||||||19n|1l9|o
+Sunset Resort Villa 1|h||||||195|1kl|o
+Sunset Resort Villa 2|h||||||198|1kq|o
+Sunset Resort Villa 3|h||||||19a|1kt|o
+Sunset Resort Villa 4|h||||||19d|1kx|o
+Sunset Resort Villa 5|h||||||19h|1l2|o
+Sunset Resort Villa 6|h||||||19i|1l6|o
+Sunset resort delta 1|h||||||19j|1kt|o
+Via Pontica Resort|h||||||19i|1k2|o
+Villas "Diana"|h||||||19i|1ij|o
+Wave Resort|h||||8217||1r1|1sp|o
+apartmens Todorovi|h||||||182|1u6|o
+Айвазовский парк|mh||||||199|1uz|o
+Ваканционен клуб Черно море|h|||Чайка 1|||19b|1k2|o
+Гранд Хотел Поморие|h|5||Проф.Стоянов 5|8200||1a8|1u2|o
+Жанета|mh|||Ген. Скобелев 1а|||17r|1uv|o
+Инкогнито|h||||||18s|1jl|o
+Комплекс При Американеца Поморие|h|||Княз Борис 19|||16v|1xb|o
+Лагун|h||||||18y|1uc|o
+Отель "Релакс"|h||||||1co|1sz|o
+Панорама|h||||||16l|1w2|o
+Поморие|h||||||16h|1w7|o
+Поморийски залив|h||||||19y|1ud|o
+СПА-хотел "Свети Георги"|h|4||Пейо Яворов 15|8200||17i|1un|o
+Св.Петър и Павел|h||||||1aj|1u1|o
+Света Мария|h|||3-ти март 3|8200||16s|1vz|o
+Семеен хотел Родос Хаус|h|||Мусала 28А|8200||1ax|1mm|o
+Сънсет Аквапарк|h||||||19v|1j2|o
+Фенер|mh||||||18l|1tc|o
+Феста Поморие Ризорт|h||||||1a0|1me|o
+Хотелски комплекс "Белите платна"|h||||||19u|1gs|o
+палас|h||||||18m|1tb|o
+хотел Дюн бютик|h|||Крайбрежна 75|8200||19k|1v7|o
+Chalet (nom non renseigné)|ch||||||1cy|1sx|mo
+Chalet (nom non renseigné)|ch||||||1dh|1ss|mo
+Chalet (nom non renseigné)|ch||||||1ce|1t4|mo
+Hôtel (nom non renseigné)|h||||||177|1v3|mo
+Maison d'hôtes (nom non renseigné)|mh|||България 11А|8200||18j|1vc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16t|1w8|mo
+Pomorie Beach Resort|ap||||||198|1jm|mo
+Sunny Days apartment|ap|||Александър Батенберг 10|8200||18q|1uz|mo
+Айвазовски парк|ap||||||193|1uv|mo
+Анели|ap|||Крайбрежна 69A|||19b|1vd|mo
+Апартхотел Лазур|ap|||Софроний Врачански 13|8200||18y|1ui|mo
+Далас 2|ch||||||1d0|1sw|mo
+Почивна станция Козлодуй|ch||||||1dt|1sp|mo
+Св. Никола|ap|||Македония 22|||194|1tx|mo
+Тонозлиеви|ap|||Тимок 4|||19g|1ud|mo

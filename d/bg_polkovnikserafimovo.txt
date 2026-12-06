@@ -1,0 +1,6 @@
+@bg_polkovnikserafimovo|41.4|24.6|bg|Polkovnik Serafimovo
+Pink House|h||4||4794||10u|1es|o
+Kambarevi house|mh||||||zz|1dq|o
+Villa Kati|h||||||122|1fy|o
+Къща за гости "Дани"|h||||||123|1fk|o
+Hôtel (nom non renseigné)|h||||4794||11o|1ga|mo

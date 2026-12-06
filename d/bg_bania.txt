@@ -1,0 +1,19 @@
+@bg_bania|41.7|23.4|bg|Баня
+Aquilon Residence & Spa|h|||6-та|||1e6|y5|o
+Grand Hotel Therme|h||||2778||1db|10c|o
+Hot Springs Medical & Spa|h|4||2-ра 43|2778||1c7|xt|o
+Seven Seasons|h||||||18f|uh|o
+Seven Springs Hotel|h||||||1dy|z7|o
+Аквилон|h||||||1e6|y4|o
+Аспа Вила|h||||||1df|100|o
+Виктория|h||||||1f4|105|o
+Вита Спрингс Спа Хотел|h|||1901 Баня|||1ax|vf|o
+При Спаска|h|3||22-ра 11|2778||1es|z0|o
+Св.Никола seit.Nikola|h|||13-та|2778||1e4|xt|o
+Термо СПА Хотел Римска Баня|h||||2778||1cm|xw|o
+Чилкова къща|mh|||16-та|2778||1df|yf|o
+Hôtel (nom non renseigné)|h||||||1nq|1e4|mo
+Maison d'hôtes (nom non renseigné)|mh|||5-та|2778||1ds|ya|mo
+Maison d'hôtes (nom non renseigné)|mh|||24-та|2778||1er|yo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e5|zl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1aq|va|mo

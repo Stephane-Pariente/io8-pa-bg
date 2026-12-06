@@ -1,0 +1,6 @@
+@bg_rila|42.0|23.0|bg|Рила
+Portala Urban Lodge|mh||3|Св. Иван Рилски 5|2630||zd|115|o
+Centaur Hotel-Restaurant|h|||Хаджи Агапи 9|2630||107|11v|o
+Къща за гости РИЛА|mh||||||yi|104|o
+Стаи за гости Гешеви|mh|||П. К. Яворов 19|2630||z9|116|o
+Hôtel (nom non renseigné)|h||||||zc|11a|mo

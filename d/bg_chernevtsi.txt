@@ -1,0 +1,20 @@
+@bg_chernevtsi|42.7|25.2|bg|Черневци
+Данината къща|mh||||||1k6|1ha|o
+Даскаловата къща|mh||||||1c4|1qm|o
+Двата щрауса|mh||||||1c8|1pm|o
+Иван Карадимитров|mh||||||1c2|1pj|o
+Иванца Бончева|mh||||||1c0|1qz|o
+Капитанова къща|mh||||||1bu|1pw|o
+Къща за гости Торбалъжи|mh||||||190|1nx|o
+Мария Савекова|mh||||||1bt|1ps|o
+Невена и Тинтява|mh||||||1bt|1qu|o
+Петко Кичуков|mh||||||1bv|1qw|o
+Петте ореха|mh||||||1c8|1q7|o
+Стефанина къща|mh||||||1ca|1qs|o
+Хаджидимовата къща|mh||||||1br|1q0|o
+Хотел Фенерите|h||||||1j4|1iu|o
+хотел Боженци|h||||||1fx|1nj|o
+Chalet (nom non renseigné)|ch||||||1jk|1ja|mo
+Hôtel (nom non renseigné)|h||||||1dq|1qu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jw|1j7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1c7|1qe|mo

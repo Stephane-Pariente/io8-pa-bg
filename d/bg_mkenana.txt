@@ -1,0 +1,6 @@
+@bg_mkenana|41.8|25.3|bg|м. Кенана
+History|h||||||144|1us|o
+Дружба|h||||||17l|1mx|o
+Калуа|h||||||15z|1se|o
+Романтика|h||||||17h|1pa|o
+Hôtel (nom non renseigné)|h||||||19l|1eo|mo

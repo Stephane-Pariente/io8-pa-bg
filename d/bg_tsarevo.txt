@@ -1,0 +1,22 @@
+@bg_tsarevo|41.9|27.6|bg|Царево
+Морска Мечта|mh||2|Морска 3|8260||23q|1z9|o
+Bay View Complex|h||||||24x|1xc|o
+Club Hotel Hermes|h||||||241|1x0|o
+Hotel Zebra|h||||||23p|1yx|o
+La Mer 2|h||||||20p|20m|o
+Regina Mare|h||||||1za|21y|o
+Sea Garden|h|2|||||23k|1zc|o
+Senerity Bay|h||||||1zj|21l|o
+Диана|h||||||23j|1y2|o
+Жълтата къща|mh|||Цар Калоян 6|8260||23g|1yr|o
+Къща за гости|mh||||||1g3|zg|o
+Къща за гости Герджикови|mh||||||1g5|zb|o
+Ла Мер|h|||Панорама 2|||205|212|o
+Марая|h||||||24f|1uz|o
+Марели|mh||||||23j|1yi|o
+Мимоза|h||||||20a|20j|o
+Хотел "Замъка"|h||||||23l|1vz|o
+Hôtel (nom non renseigné)|h||||||23q|1xe|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1zd|20y|mo
+Maison d'hôtes (nom non renseigné)|mh||||||20g|20k|mo
+Морски бриз|ch||||8260||24g|1vh|mo

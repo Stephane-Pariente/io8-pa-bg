@@ -1,0 +1,63 @@
+@bg_sozopol|42.2|27.5|bg|Созопол
+Sunny Hotel Sozopol|h|3|48||||1m1|1kg|o
+Hotel Sveti Nikola|h||30|Street 124 8|8130||1j5|1lj|o
+Villa Pashovi|h|2|14|Люлин 26|8130||1om|1hj|o
+Ирива|mh||9|ул.София 4|||1le|1o3|o
+Милея|mh||9|София 4|8130||1lb|1o6|o
+Alatoni Beach Hotel|h|||Кап. Петко Войвода 23|8130||1or|1iz|o
+Amon Ra Hotel|h|||Одеса 28|||1oj|1jt|o
+Antares City Sozopol|h|||Кап. Петко Войвода 20A|8130||1om|1j4|o
+Antea|h||||||1ox|1j7|o
+Aparthotel Lily Beach|h||||8130||1hz|1k5|o
+Casa Del Sol|h||||||1o2|1jf|o
+Family Hotel Apolonia|h|||Люлин 7|||1oj|1i0|o
+Golden Fish|h||||||1om|1jo|o
+Green Hills Hotel|h||||||1ld|1oc|o
+Guest house DENIKA|mh||||||1ns|1hr|o
+Hera Hotel|h|3|||||1mf|1jg|o
+Hotel Briz|h|||Одеса 34|8130||1oh|1jt|o
+Hotel Miramar|h||||||1gq|1km|o
+Hotel Onegin building 2|h|||Републиканска 41|8431||1na|1j4|o
+Laleya|h|3|||||1o8|1i0|o
+Martinez|h||||||1ne|1j2|o
+Melia Mar|h|||Виа Понтика 45|8130||1lk|1m2|o
+Orka|mh||||||1of|1iq|o
+Parus Rezident|mh||||||1i6|1k5|o
+Safe heaven|h|||ул. Калфата 38|||1m4|1kq|o
+Saint Valentine|h||||||1ia|1k5|o
+Sea Sense - Boutique Hotel|h|3|||||1lw|1l5|o
+Selena|h|4|||||1ok|1io|o
+Serena Residence|h||||||1hz|1jc|o
+St Nikola|h||||||1oj|1jy|o
+Villa List|h|4||Яни Попов 5|8130||1ok|1ik|o
+momchilovi|mh||||||1o9|1ic|o
+Аиа|h||||||1j3|1kw|o
+Блу Ориндж|h||||||1lk|1bb|o
+Бобчев|h||||||1ob|1hj|o
+Вілла Бізантіум|h||||||1mr|1dh|o
+Диамант|mh||||||1nt|1ht|o
+Каза дел Маре|h||||||1q9|1ig|o
+Корал|h||||||1ow|1j4|o
+Лагуна бийч ризорт и спа|h||||||1li|1bm|o
+Марант|h||||||1in|1kc|o
+Парнас|h||||||1ov|1j0|o
+Позеидон|h||||8130||1of|1ik|o
+Семеен хотел Барекс|h||||||1m1|1ku|o
+Семеен хотел Янкови|h|||Вихрен 29|||1o6|1h4|o
+Созопол|h||||||1p7|1hj|o
+Созополи Стайл Клуб|h||||||1lk|1bg|o
+Частен дом Цоневи Созопол|h|||Одеса 59|8130||1ow|1jt|o
+х-л Калитея / Kalithea|h||||||1om|1hl|o
+Appartement touristique (nom non renseigné)|ap|||Созополски Манастири 10|8130||1lo|1ka|mo
+Appartement touristique (nom non renseigné)|ap||||||1oc|1j8|mo
+Green Life Sozopol|ap||||8130||1gu|1kl|mo
+Hôtel (nom non renseigné)|h||||||1ls|1lk|mo
+Hôtel (nom non renseigné)|h||||||1lw|1nx|mo
+Hôtel (nom non renseigné)|h||||||1m9|1k9|mo
+Hôtel (nom non renseigné)|h||||||1lj|1b3|mo
+Hôtel (nom non renseigné)|h||||||1ok|1in|mo
+Hôtel (nom non renseigné)|h||||||1ka|1n9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Стара планина 12a|||1ni|1gu|mo
+Penthouse|ap|||Люлин 39|8130||1of|1h0|mo
+Santa Marina Holiday Village|ap||||8130||1md|1e2|mo
+Хармани|ap||||||1nr|1j8|mo

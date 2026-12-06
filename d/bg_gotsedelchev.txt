@@ -1,0 +1,8 @@
+@bg_gotsedelchev|41.4|23.4|bg|Гоце Делчев
+Complex Uva Nestum Wine & SPA|h|||бул Гоце Делчев 125|||1dl|2sg|o
+Dream hotel|h||||||1bs|2ja|o
+Hotel Gotse Delchev|h||||||1bo|2p4|o
+Hotel Nevrokop|h|||Михаил Антонов 1|2900||1c9|2ix|o
+Hôtel (nom non renseigné)|h||||||1bn|2lz|mo
+Hôtel (nom non renseigné)|h||||||1d7|2v4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kq|158|mo

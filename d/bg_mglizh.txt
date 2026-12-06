@@ -1,0 +1,6 @@
+@bg_mglizh|42.5|25.3|bg|Мъглиж
+Комплекс "Легея"|mo||||||si|20g|o
+Телбизови къщи|mh|||6-ти септември 108|6180||w7|1vb|o
+Хотел-ресторант "Изворово"|h||||||19l|1eo|o
+Hôtel (nom non renseigné)|h||||||19l|1eo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gg|1tk|mo

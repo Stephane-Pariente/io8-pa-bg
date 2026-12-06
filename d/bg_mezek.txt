@@ -1,0 +1,15 @@
+@bg_mezek|41.4|25.9|bg|Мезек
+Калайджиевата къща|mh||5||6521||2lm|1ga|o
+Вила Мезек|mh||4||||2m0|1gk|o
+Райски кът|mh||3||||2me|1fq|o
+Fantazia|h||||||3fi|1eo|o
+Hotel Maritsa|h||||||3ff|1eg|o
+Villa Anika|mh||||||2m5|1go|o
+Бялата къща|mh||||||1j2|16x|o
+Намасте|mh||||||1j2|172|o
+Родопската къща|mh||||||2ml|1fz|o
+Теохара|mh||||||2m4|1gb|o
+Тони|mh||||||2mp|1ga|o
+Chalet (nom non renseigné)|ch||||||2lg|1fq|mo
+Guest House "Villa Kaleto"|ch||||||2l6|1f7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2md|1fs|mo

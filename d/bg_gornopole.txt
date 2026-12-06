@@ -1,0 +1,6 @@
+@bg_gornopole|41.5|25.6|bg|Горно поле
+The Wild Farm|mh||||||18f|1xp|o
+Арда|h||||||vp|xo|o
+Комплекс Перпера|h||||||vw|x8|o
+Къща за гости "Чолакови"|mh||||||194|2i9|o
+Hôtel (nom non renseigné)|h||||||110|20c|mo

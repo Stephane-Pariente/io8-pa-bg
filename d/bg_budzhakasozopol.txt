@@ -1,0 +1,11 @@
+@bg_budzhakasozopol|42.2|27.6|bg|Буджака, Созопол
+Duni Marina Beach|h|4|||||1c5|v4|o
+Duni Royal Palace|h|5|||||1c1|vm|o
+Hotel Belleville|h|4|||||1bx|tk|o
+Hotel South Pearl Residence|h||||8130||1fa|t2|o
+Аркутино Фемили Ризорт|h|4|||||118|z4|o
+Корал|h||||||1bl|st|o
+Лагуна|h||||||1bs|ti|o
+Пеликан|h|3|||||1cq|v1|o
+Романс|h||||||1bo|t5|o
+Флора|h||||||1bf|sy|o

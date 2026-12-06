@@ -1,0 +1,5 @@
+@bg_ploshchadsvoboda|44.0|27.1|bg|Площад Свобода
+Danube|h|||1|||wl|18s|o
+Serdika|h|||Ul.Tutrakanska 17|||td|12c|o
+Hôtel (nom non renseigné)|h||||||v8|16u|mo
+Motel (nom non renseigné)|mo||||||vu|17t|mo

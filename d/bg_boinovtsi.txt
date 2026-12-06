@@ -1,0 +1,12 @@
+@bg_boinovtsi|42.6|25.0|bg|Бойновци
+Little River Guest House|mh||||5307||1z3|1p0|o
+Балнеохотел „Люляци”|h||||||217|1gu|o
+Еделвайс|h||||||17z|1wx|o
+Импулс|h||||||18k|1uq|o
+Исполин|h||||||15q|1uh|o
+Прима-С|h||||||16k|1sq|o
+Семеен хотел "Географски център"|h||||||1a1|1uj|o
+Узана|h||||||15y|1uw|o
+Hôtel (nom non renseigné)|h||||||1a1|1ui|mo
+Hôtel (nom non renseigné)|h||||||18l|1uo|mo
+Hôtel (nom non renseigné)|h||||||16j|1ss|mo

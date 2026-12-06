@@ -1,0 +1,8 @@
+@bg_plpreobrazhenie|41.8|27.4|bg|пл. Преображение
+Резвая|h||14|1|||1dz|yo|o
+Bildniks|h||||||1dn|y7|o
+veleka|ah||||||1ds|103|o
+Мотел Ресторант Козият Рог|mo||||||1di|wp|o
+Себър|mh|||Цар Калоян 5|||1e7|112|o
+Старлес|mh|||България 12|||1ee|yd|o
+Maison d'hôtes (nom non renseigné)|mh||||||1dy|y5|mo

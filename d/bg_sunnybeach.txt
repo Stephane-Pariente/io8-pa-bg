@@ -1,0 +1,50 @@
+@bg_sunnybeach|42.5|27.6|bg|Sunny Beach
+Babylon Hotel|h||||||1fh|tv|o
+Balaton|h||||||1fk|tz|o
+Bavaro|h||||||1eq|u9|o
+Continental Park Hotel|h||||||1ef|tg|o
+Dunav Hotel|h|4|||||1f3|tn|o
+Europe Hotel & Casino|h|||к.к, Изток,|8240||1f8|uq|o
+Golden Rainbow VIP Residence|h||||8230||1ep|v1|o
+Hotel Burgas Beach|h||||||1ei|uu|o
+Hotel Lotus Sunny Beach|h|3|||||1fb|ub|o
+Hotel Ministry of Bulgaria|h||||||1di|u5|o
+Meridian|h||||||1f8|tp|o
+Persani apartment|h||||||1e2|tb|o
+River Park|h||||||1dh|ta|o
+Rome Palace|h||||||1dq|tk|o
+Zaara Hotel|h|||Fregata Area|8240||1d4|tg|o
+hotel Azurro|h||||||1f1|u8|o
+Аквамарин|h|4|||||1dp|t8|o
+Арда|h||||||1fc|ti|o
+Байкал|h||||||1fv|u4|o
+Вила Коста|h||||||1cx|tg|o
+Кавказ|h|4|||||1dz|tq|o
+Комплекс Елит 2|h||||||1d3|t3|o
+Комплекс Елит 3|h||||||1d3|sr|o
+Корона|h||||||1eq|u9|o
+Лонгоза|h||||||1dp|tv|o
+Несебър бийч|h||||||1f3|ui|o
+Ориент|h||||||1ed|tn|o
+Плиска 2-3*|h||||||1fq|uj|o
+Поморие|h||||||1fq|ur|o
+СБР "Стайков и Фамилия"|h||||||1ez|ua|o
+Тарсис|h||||||1ef|s8|o
+Тиара бийч|h|4|||||1eh|u3|o
+Тунджа|h||||||1fm|tt|o
+Феникс|h||||||1g0|uk|o
+Черно море|h||||||1dv|tc|o
+Янтра|h||||||1fh|tp|o
+Bratanov VIP Zone apartments|ap||2||||1dr|sk|mo
+Bratanov VIP Vision apartments|ap||||||1du|sd|mo
+Gerber Residence 2|ap||||||1ec|sf|mo
+Gerber Residence 3|ap||||||1ej|so|mo
+Hôtel (nom non renseigné)|h||||||1f8|tp|mo
+Sunny Home 2|ap||||||1e7|su|mo
+Sunset Beach 3|ap||||||1ec|so|mo
+Tarsis 1|ap||||||1ek|s8|mo
+Tarsis 2|ap||||||1eh|s8|mo
+Tarsis 3|ap||||||1ei|s4|mo
+Tarsis 4|ap||||||1el|s4|mo
+Tarsis 5|ap||||||1ef|s8|mo
+Tarsis Nova|ap||||||1e9|s5|mo

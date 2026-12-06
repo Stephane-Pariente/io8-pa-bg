@@ -1,0 +1,8 @@
+@bg_breznik|42.5|22.5|bg|Брезник
+Бърдото|h||19||||1tg|34z|o
+Слаковци|h||||||1k3|33v|o
+Спа Хотел Ерма|h||||||2l7|162|o
+Хижата|h||||||1st|35q|o
+Хотел на кьоше|h||||||2kw|15n|o
+Maison d'hôtes (nom non renseigné)|mh||||||ru|3d6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12h|2nt|mo

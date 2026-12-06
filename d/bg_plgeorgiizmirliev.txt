@@ -1,0 +1,6 @@
+@bg_plgeorgiizmirliev|42.9|25.5|bg|пл. Георги Измирлиев
+Ваканционно селище "Манастира"|h||||||1ih|1kx|o
+х-л Раховец|h|||1|||1pk|1gj|o
+хотел Светицата|h||||||1jo|1mc|o
+Appartement touristique (nom non renseigné)|ap||||||1q5|1g8|mo
+Hôtel (nom non renseigné)|h||||||1rg|1et|mo
